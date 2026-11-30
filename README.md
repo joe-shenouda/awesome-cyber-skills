@@ -168,4 +168,4 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) b
 
 - Projects that are no longer maintained are listed separately in [archived-projects.md](archived-projects.md) and are not part of the curated selection above.
 - Entries have been contributed by [foleranser](https://github.com/foleranser), [filinpavel](https://github.com/filinpavel), [BenDrysdale](https://github.com/BenDrysdale), [HrushikeshK](https://github.com/HrushikeshK), [deveyNull](https://github.com/deveyNull), [nirmalunagar](https://github.com/nirmalunagar), [roya0045](https://github.com/roya0045), [photoelf](https://github.com/photoelf), [AverageS](https://github.com/AverageS), [pentesttools-com](https://github.com/pentesttools-com) and [Warxim](https://github.com/Warxim).
-- The list is maintained by Joseph Shenouda on [LinkedIn](https://www.linkedin.com/in/josephshenouda/), [X](https://twitter.com/JoeyShenouda) and [Cyber Security News](https://www.cyber-consult.org).
+- The list is maintained by Joseph Shenouda on [LinkedIn](https://www.linkedin.com/in/josephshenouda/), [X](https://twitter.com/JoeyShenouda) and [Shenouda.nl](https://www.shenouda.nl).
