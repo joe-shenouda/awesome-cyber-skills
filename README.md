@@ -109,7 +109,7 @@
 - [Hack Yourself First](https://hackyourselffirst.troyhunt.com/) - Course that teaches web developers to identify risks in their own sites before attackers do.
 - [HackerTest](https://www.hackertest.net/) - Online hacker simulation with 20 levels.
 - [Hacking-Lab](https://gorilla.hacking-lab.com/) - Online platform for ethical hacking and security challenges with labs for the European Cyber Security Challenge.
-- [HackThis!!](https://www.hackthis.co.uk/) - Hacking challenges covering many aspects of security across more than 50 levels.
+- [HackThis](https://www.hackthis.co.uk/) - Hacking challenges covering many aspects of security across more than 50 levels.
 - [MysteryTwister C3](https://www.mysterytwisterc3.org/en/) - Crypto challenges that range from the simple Caesar cipher all the way to modern AES.
 - [OWASP Broken Web Applications](https://sourceforge.net/projects/owaspbwa/) - Collection of vulnerable web applications distributed as a virtual machine.
 - [PicoCTF](https://picoctf.com/) - Capture the flag game for middle and high school students with challenges built around a storyline.
