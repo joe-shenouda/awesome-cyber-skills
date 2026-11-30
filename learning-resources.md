@@ -1,0 +1,26 @@
+# Learning Resources
+
+These resources support cybersecurity study but do not give you an environment in which you can actively perform an exercise, so they live here instead of in the [main list](README.md). A course qualifies for the main list only when it ships executable, hands-on labs.
+
+## Courses and Training Platforms
+
+- [Cybrary](https://www.cybrary.it/) - Commercial learning platform with a free tier of courses.
+- [Cyber Degrees](https://www.cyberdegrees.org/resources/free-online-courses/) - Directory of free online cybersecurity courses.
+- [Cyber Security Base](https://cybersecuritybase.github.io/) - Free courses from the University of Helsinki made in collaboration with F-Secure.
+- [CyberTraining 365](https://www.cybertraining365.com/cybertraining/FreeClasses) - Free classes from a provider that also sells a paid curriculum.
+- [Information Assurance Support Environment](https://public.cyber.mil/cyber-training/training-catalog/?_training_types=3-training-student-self-paced) - Self-paced cybersecurity training for military and government personnel.
+- [Malware Analysis](https://github.com/RPISEC/Malware) - Course materials for malware analysis.
+- [Metasploit Unleashed](https://www.offensive-security.com/metasploit-unleashed/) - Free ethical hacking course that teaches the Metasploit framework.
+- [Modern Binary Exploitation](https://github.com/RPISEC/MBE) - Course materials for modern binary exploitation.
+- [National Institutes of Health](https://irtsectraining.nih.gov/publicUser.aspx) - Short courses on information security and privacy awareness.
+- [OpenSecurityTraining](https://opensecuritytraining.info/Training.html) - Training material for computer security classes on any topic that runs at least a day.
+- [Professor Messer](https://www.professormesser.com/) - Free security training videos next to material for CompTIA, network and Microsoft certification tracks.
+- [Roppers Academy](https://www.hoppersroppers.org/training.html) - Free courses on computing and security fundamentals that train a beginner to crack a first capture the flag.
+- [SANS Cyber Aces](https://cyberaces.org/courses/) - Selected courses from the SANS Institute curriculum that are available free online.
+
+## Knowledge Bases and Reference Material
+
+- [Gh0stlab](http://www.gh0st.net/?p=19) - Security research network where like-minded individuals work together on shared research.
+- [Hack Yourself First](https://hackyourselffirst.troyhunt.com/) - Course that teaches web developers to identify risks in their own sites before attackers do.
+- [Hacksplaining](https://www.hacksplaining.com/) - Interactive security training for developers that explains how common web attacks work.
+- [HackTricks](https://book.hacktricks.xyz/) - Pentesting knowledge base covering web, cloud, binary exploitation and privilege escalation.
