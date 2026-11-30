@@ -60,7 +60,7 @@
 
 ## Reverse Engineering
 
-- [Arizona Cyber Warfare Range](http://azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
+- [Arizona Cyber Warfare Range](https://www.azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
 - [Crackmes.one](https://crackmes.one/) - Community-driven place to download crackmes and improve reverse engineering skills.
 - [GOAD](https://github.com/Orange-Cyberdefense/GOAD) - Vulnerable Active Directory lab that gives pentesters a ready-to-use environment to practice attack techniques in.
 - [Google Gruyere](https://google-gruyere.appspot.com/) - Labs that show how common web vulnerabilities such as cross-site scripting and cross-site request forgery are found, fixed and avoided.
@@ -85,7 +85,7 @@
 
 ## System and Network Exploitation
 
-- [Damn Vulnerable Linux](http://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/) - Linux distribution deliberately filled with broken, misconfigured, outdated and exploitable software.
+- [Damn Vulnerable Linux](https://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/) - Linux distribution deliberately filled with broken, misconfigured, outdated and exploitable software.
 - [Damn Vulnerable Thick Client App](https://github.com/secvulture/dvta) - Vulnerable thick client application written in C# and .NET.
 - [Exploit Exercises](https://exploit-exercises.com/) - Virtual machines and challenges covering privilege escalation, vulnerability analysis, exploit development and reverse engineering.
 - [Gracefully Vulnerable Virtual Machine](https://www.vulnhub.com/entry/seattle-v03,145/) - Pen testing scenario virtual machine that simulates a simple e-commerce site with a number of known web flaws.
@@ -102,7 +102,7 @@
 - [Defbox](https://defbox.io/) - Simulates real-life cyber threats in a safe environment.
 - [EchoCTF](https://echoctf.com/) - Cyber range that runs capture the flag challenges on real IT infrastructure.
 - [Gh0stlab](http://www.gh0st.net/?p=19) - Security research network where like-minded individuals work together on shared research.
-- [GoatseLinux](http://neutronstar.org/goatselinux.html) - VMware image that can be run for penetration testing purposes.
+- [GoatseLinux](https://neutronstar.org/goatselinux.html) - VMware image that can be run for penetration testing purposes.
 - [Hack The Box](https://www.hackthebox.eu/) - Online platform for practicing penetration testing skills, where an entry-level challenge has to be solved before joining.
 - [Hack The Box Academy](https://academy.hackthebox.com/) - Structured learning paths covering offensive, defensive and general security skills.
 - [Hack This Site](https://www.hackthissite.org/) - Hacking games with many levels, articles and an active community forum.
@@ -112,12 +112,12 @@
 - [HackThis](https://www.hackthis.co.uk/) - Hacking challenges covering many aspects of security across more than 50 levels.
 - [MysteryTwister C3](https://www.mysterytwisterc3.org/en/) - Crypto challenges that range from the simple Caesar cipher all the way to modern AES.
 - [OWASP Broken Web Applications](https://sourceforge.net/projects/owaspbwa/) - Collection of vulnerable web applications distributed as a virtual machine.
-- [PicoCTF](https://picoctf.com/) - Capture the flag game for middle and high school students with challenges built around a storyline.
+- [CyLab Security Academy](https://picoctf.org/) - Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [pwn.college](https://pwn.college/) - Hands-on cybersecurity education platform that covers everything from Linux basics to memory corruption and exploitation.
 - [Pwnable.kr](https://pwnable.kr/) - Non-commercial wargame site that provides system exploitation challenges.
 - [RingZer0 CTF](https://ringzer0ctf.com/) - Online capture the flag with challenges across cryptography, forensics, web exploitation, reverse engineering and steganography.
 - [Root Me](https://www.root-me.org/) - Hundreds of challenges and virtual environments where each challenge can be solved in many ways.
-- [SG6 SecGame](http://sg6-labs.blogspot.nl/2007/12/secgame-1-sauron.html) - Series of vulnerable GNU/Linux systems presented in Spanish.
+- [SG6 SecGame](https://sg6-labs.blogspot.com/2007/12/secgame-1-sauron.html) - Series of vulnerable GNU/Linux systems presented in Spanish.
 - [Smash The Stack](https://www.smashthestack.org/) - Wargames that simulate software vulnerabilities so that exploitation can be practiced legally.
 - [TryHackMe](https://tryhackme.com) - Platform for learning cybersecurity through hands-on virtual labs that are organized around rooms.
 - [W3Challs](https://w3challs.com) - Penetration testing platform that offers computer challenges grouped by security category.
@@ -131,7 +131,7 @@
 
 ## Tutorials, Courses and Knowledge Bases
 
-- [Cyber Degrees](http://www.cyberdegrees.org/resources/free-online-courses/) - List of free online cybersecurity courses.
+- [Cyber Degrees](https://www.cyberdegrees.org/resources/free-online-courses/) - List of free online cybersecurity courses.
 - [Cyber Security Base](https://cybersecuritybase.github.io/) - Free courses from the University of Helsinki made in collaboration with F-Secure.
 - [Cybrary](https://www.cybrary.it/) - Free and open source cybersecurity learning.
 - [CyberTraining 365](https://www.cybertraining365.com/cybertraining/FreeClasses) - Free classes from a provider that also sells a paid curriculum.
@@ -168,4 +168,4 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) b
 
 - Projects that are no longer maintained are listed separately in [archived-projects.md](archived-projects.md) and are not part of the curated selection above.
 - Entries have been contributed by [foleranser](https://github.com/foleranser), [filinpavel](https://github.com/filinpavel), [BenDrysdale](https://github.com/BenDrysdale), [HrushikeshK](https://github.com/HrushikeshK), [deveyNull](https://github.com/deveyNull), [nirmalunagar](https://github.com/nirmalunagar), [roya0045](https://github.com/roya0045), [photoelf](https://github.com/photoelf), [AverageS](https://github.com/AverageS), [pentesttools-com](https://github.com/pentesttools-com) and [Warxim](https://github.com/Warxim).
-- The list is maintained by Joseph Shenouda on [LinkedIn](https://www.linkedin.com/in/josephshenouda/), [X](https://twitter.com/JoeyShenouda) and [Shenouda.nl](https://www.shenouda.nl).
+- The list is maintained by Joseph Shenouda on [LinkedIn](https://www.linkedin.com/in/josephshenouda/), [X](https://twitter.com/JoeyShenouda), [Cyber Security News](https://www.cyber-consult.org) and [Shenouda.nl](https://www.shenouda.nl).
