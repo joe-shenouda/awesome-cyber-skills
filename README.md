@@ -19,6 +19,7 @@
 - [Mobile Security](#mobile-security)
 - [System and Network Security](#system-and-network-security)
 - [Exploit Development and Reverse Engineering](#exploit-development-and-reverse-engineering)
+- [Hardware and Firmware Security](#hardware-and-firmware-security)
 - [Capture the Flag and Wargames](#capture-the-flag-and-wargames)
 - [Blue Team, Incident Response and Digital Forensics](#blue-team-incident-response-and-digital-forensics)
 
@@ -35,7 +36,7 @@
 - [Damnvulnerable.me](https://github.com/skepticfx/damnvulnerable.me) - Deliberately vulnerable modern-day application with a focus on DOM-related bugs.
 - [exploit.co.il Vulnerable Web App](https://sourceforge.net/projects/exploitcoilvuln/) - Learning platform for testing a range of SQL injection techniques.
 - [Google Gruyere](https://google-gruyere.appspot.com/) - Labs that show how common web vulnerabilities such as cross-site scripting and cross-site request forgery are found, fixed and avoided.
-- [Hacker101](https://www.hacker101.com/) - Free web security class from HackerOne with videos, write-ups and an always-on capture the flag.
+- [Hacker101](https://www.hacker101.com/) - Free web security class from HackerOne with an always-on capture the flag to practise bug-bounty skills on.
 - [Hackxor](https://hackxor.net/) - Web application hacking game where levels progress from basic to realistic web vulnerabilities.
 - [Java Vulnerable Lab](https://github.com/CSPF-Founder/JavaVulnerableLab) - Vulnerable Java web application for practicing web application security.
 - [OWASP Mutillidae II](https://owasp.org/www-project-mutillidae-ii/) - Free and open source deliberately vulnerable web application that provides a target for web security practice.
@@ -89,10 +90,13 @@
 
 - [Crackmes.one](https://crackmes.one/) - Community-driven place to download crackmes and improve reverse engineering skills.
 - [Exploit Exercises](https://exploit-exercises.com/) - Virtual machines and challenges covering privilege escalation, vulnerability analysis, exploit development and reverse engineering.
-- [HackSys Extreme Vulnerable Driver](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) - Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.
-- [Microcorruption CTF](https://microcorruption.com/login) - Hardware challenge where a debugger and a device are used to find the input that unlocks the device.
 - [OWASP MASTG Crackmes](https://github.com/OWASP/mastg/tree/master/Crackmes) - Reverse engineering and cracking challenges for Android and iOS applications.
 - [Reversing.kr](https://reversing.kr) - Challenges that test cracking and reverse engineering skills.
+
+## Hardware and Firmware Security
+
+- [HackSys Extreme Vulnerable Driver](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) - Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.
+- [Microcorruption CTF](https://microcorruption.com/login) - Hardware challenge where a debugger and a device are used to find the input that unlocks the device.
 
 ## Capture the Flag and Wargames
 
@@ -103,7 +107,7 @@
 - [Defbox](https://defbox.io/) - Platform that simulates real-life cyber threats in a safe environment.
 - [EchoCTF](https://echoctf.com/) - Cyber range that runs capture the flag challenges on real IT infrastructure.
 - [GoatseLinux](https://neutronstar.org/goatselinux.html) - VMware image that can be run for penetration testing purposes.
-- [Hack The Box](https://www.hackthebox.eu/) - Cybersecurity training platform with hands-on penetration testing labs and challenges.
+- [Hack The Box](https://www.hackthebox.com/) - Cybersecurity training platform with hands-on penetration testing labs and challenges.
 - [Hack The Box Academy](https://academy.hackthebox.com/) - Structured learning paths with hands-on modules covering offensive, defensive and general security skills.
 - [Hack This Site](https://www.hackthissite.org/) - Hacking games with many levels, articles and an active community forum.
 - [HackerTest](https://www.hackertest.net/) - Online hacker simulation with 20 levels.
