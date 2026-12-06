@@ -131,6 +131,7 @@
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
 - [LetsDefend](https://letsdefend.io/) - Blue team training with MITRE ATT&CK-mapped courses and browser-based incident response challenges.
+- [cisa-kev-nvd-cve-vulnerability-mcp](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Open MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE records during incident triage.
 
 ## Contributing
 
