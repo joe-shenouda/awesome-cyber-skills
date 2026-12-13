@@ -44,6 +44,7 @@
 - [PentesterLab](https://pentesterlab.com/exercises/) - Hands-on exercises that take a SQL injection from the first request to a system shell.
 - [Peruggia](https://sourceforge.net/projects/peruggia/) - Safe and legal environment for learning common attacks on web applications, disguised as an image gallery.
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security) - Free online labs covering topics such as cross-site scripting, SQL injection, SSRF, authentication flaws and deserialization.
+- [Ratchet Station](https://ratchetstation.dev) - Open-source, deliberately vulnerable web application with a live, in-scope target where each captured OWASP Top 10 flag is patched and the next version ships harder.
 - [SecuriBench Micro](https://github.com/too4words/securibench-micro) - Small test cases for exercising the different parts of a static security analyzer.
 - [Sentinel Testbed](https://github.com/dobin/SentinelTestbed) - Vulnerable website that is used to test Sentinel features.
 - [SocketToMe](https://digi.ninja/projects/sockettome.php) - Small application for testing web socket handling.
