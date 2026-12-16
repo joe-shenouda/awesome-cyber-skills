@@ -116,9 +116,15 @@
 
 ## Hardware and Firmware Security
 
+- [Binwalk](https://github.com/ReFirmLabs/binwalk) - Firmware analysis tool for searching, extracting and reverse engineering embedded firmware images.
+- [ChipWhisperer](https://github.com/newaetech/chipwhisperer) - Open-source platform for side-channel power analysis and fault injection attacks against embedded hardware.
+- [Damn Vulnerable Router Firmware](https://github.com/praetorian-inc/DVRF) - Intentionally vulnerable router firmware for practicing embedded exploitation and firmware analysis.
+- [Firmadyne](https://github.com/firmadyne/firmadyne) - Automated dynamic analysis system for emulating and testing Linux-based embedded firmware.
 - [HackSys Extreme Vulnerable Driver](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) - Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.
 - [Microcorruption CTF](https://microcorruption.com/login) - Hardware challenge where a debugger and a device are used to find the input that unlocks the device.
 - [OWASP IoT Goat](https://github.com/OWASP/IoTGoat) - Deliberately insecure IoT firmware that provides a hands-on target for embedded and firmware security testing.
+- [RouterSploit](https://github.com/threat9/routersploit) - Exploitation framework for embedded devices, with modules for routers and other network hardware.
+- [UEFITool](https://github.com/LongSoft/UEFITool) - UEFI firmware image viewer and editor for inspecting and modifying firmware volumes.
 
 ## Capture the Flag and Wargames
 
