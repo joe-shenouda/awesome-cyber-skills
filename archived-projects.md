@@ -6,7 +6,7 @@ These projects were part of the list at one point, but their repositories have b
 
 - [Damn Vulnerable Android App](https://code.google.com/archive/p/dvaa/) - Android application with intentional vulnerabilities, hosted on the retired Google Code platform.
 - [Damn Vulnerable iOS App](http://damnvulnerableiosapp.com/) - iOS application that is intentionally vulnerable, hosted on a domain that is no longer active.
-- [Damn Vulnerable Router Firmware](https://github.com/praetorian-inc/DVRF) - Firmware for emulating CPU architectures outside of x86_64, repository archived by its owner.
+- [Damn Vulnerable Router Firmware](https://github.com/praetorian-inc/DVRF) - Intentionally vulnerable Linksys E1550 router firmware with MIPS exploitation challenges, repository archived by its owner.
 - [Damn Vulnerable Web Services](https://github.com/snoopysecurity/dvws) - Insecure web application with vulnerable web service components, repository archived by its owner.
 - [Hackademic](https://github.com/Hackademic/hackademic) - Realistic scenarios built around the OWASP Top 10, repository archived by its owner.
 - [Hackazon](https://github.com/rapid7/hackazon) - Modern vulnerable web application, repository archived by its owner.
