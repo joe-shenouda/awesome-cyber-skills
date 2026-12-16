@@ -1,4 +1,4 @@
-# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml)
 
 <a href="https://github.com/joe-shenouda/awesome-cyber-skills">
   <picture>
