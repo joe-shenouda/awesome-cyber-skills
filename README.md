@@ -26,6 +26,8 @@
 - [Hardware and Firmware Security](#hardware-and-firmware-security)
 - [Capture the Flag and Wargames](#capture-the-flag-and-wargames)
 - [Blue Team, Incident Response and Digital Forensics](#blue-team-incident-response-and-digital-forensics)
+- [Roadmap](#roadmap)
+- [Contributors](#contributors)
 
 ## Web Application Security
 
