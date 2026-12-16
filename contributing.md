@@ -1,6 +1,6 @@
 # Contribution Guidelines
 
-Thanks for helping to improve this list. This list curates free and legal places where you can actually practice cybersecurity skills, so every addition has to clear a high bar.
+Thanks for helping to improve this list. This list curates free and legal places where you can actually practice cybersecurity skills, so every addition has to clear a high bar. Questions, or unsure whether a project fits? Open an issue or start a thread in [Discussions](https://github.com/joe-shenouda/awesome-cyber-skills/discussions) before investing time in a pull request.
 
 ## What belongs in the main list
 

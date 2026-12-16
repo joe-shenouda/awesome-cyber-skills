@@ -187,7 +187,7 @@
 
 ## Contributing
 
-Contributions are welcome! Read the [contribution guidelines](contributing.md) before opening a pull request.
+Contributions are welcome! Read the [contribution guidelines](contributing.md) before opening a pull request. Browse the [good first issues](https://github.com/joe-shenouda/awesome-cyber-skills/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22), check the open [roadmap issues](https://github.com/joe-shenouda/awesome-cyber-skills/issues?q=is%3Aissue+is%3Aopen+label%3Aroadmap), or start a thread in [Discussions](https://github.com/joe-shenouda/awesome-cyber-skills/discussions) to suggest a lab before opening a pull request.
 
 ## Footnotes
 
