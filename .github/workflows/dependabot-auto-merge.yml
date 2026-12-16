@@ -17,10 +17,10 @@ jobs:
         id: metadata
         uses: dependabot/fetch-metadata@21025c705c08248db411dc16f3619e6b5f9ea21a # v2
         with:
-          github-token: "\${{ secrets.GITHUB_TOKEN }}"
+          github-token: "${{ secrets.GITHUB_TOKEN }}"
       - name: Enable auto-merge for patch updates
         if: steps.metadata.outputs.update-type == 'semver-patch'
         env:
-          GH_TOKEN: \${{ secrets.GITHUB_TOKEN }}
-          PR_URL: \${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
         run: gh pr merge --auto --squash --delete-branch "$PR_URL"
