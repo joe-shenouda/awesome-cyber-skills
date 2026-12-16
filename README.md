@@ -59,26 +59,34 @@
 
 ## Cryptography
 
+- [CryptoClub](https://www.cryptoclub.org/) - Interactive cryptography challenges and games that teach ciphers, modular arithmetic and crypto concepts.
 - [CryptoHack](https://cryptohack.org/) - Free platform for learning modern cryptography through challenges that range from classic ciphers to RSA and AES.
 - [CryptOMG](https://github.com/SpiderLabs/CryptOMG) - Configurable capture the flag test bed that highlights common flaws in cryptographic implementations.
 - [Cryptopals](https://cryptopals.com/) - Practical cryptography challenges that build from basic XOR ciphers to breaking real-world cryptographic systems.
 
 ## Active Directory and Identity Security
 
+- [DetectionLab](https://github.com/clong/DetectionLab) - Automates a Windows and Active Directory lab with security tooling, logging and detection practice.
 - [GOAD](https://github.com/Orange-Cyberdefense/GOAD) - Vulnerable Active Directory environment for practicing penetration testing techniques.
+- [Ludus](https://www.ludus.cloud/) - Cyber range platform for deploying Active Directory and Windows lab environments from templates.
 - [VulnAD](https://github.com/safebuffer/vulnerable-AD) - PowerShell scripts that build a deliberately vulnerable Active Directory lab for practicing AD attack and defense.
 
 ## Cloud and Infrastructure Security
 
 - [AWS Goat](https://github.com/ine-labs/AWSGoat) - Deliberately vulnerable AWS infrastructure for practicing cloud penetration testing and privilege escalation.
 - [AzureGoat](https://github.com/ine-labs/AzureGoat) - Deliberately vulnerable Azure infrastructure for practicing cloud penetration testing.
+- [CloudFoxable](https://github.com/BishopFox/cloudfoxable) - Vulnerable-by-design AWS playground for practicing cloud penetration testing with CloudFox.
 - [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) - Vulnerable by design AWS deployment tool for practicing cloud penetration testing.
+- [GCP Goat](https://github.com/ine-labs/GCPGoat) - Deliberately vulnerable Google Cloud (GCP) infrastructure for practicing cloud penetration testing.
 - [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) - Intentionally vulnerable Kubernetes cluster for practicing Kubernetes security and attack techniques.
+- [SadCloud](https://github.com/nccgroup/sadcloud) - Terraform tooling that stands up purposefully insecure cloud infrastructure for attack and defence practice.
 
 ## Mobile Security
 
 - [Damn Vulnerable Hybrid Mobile App](https://github.com/logicalhacking/DVHMA) - Hybrid Android application that intentionally contains vulnerabilities.
+- [AndroGoat](https://github.com/satishpatnayak/AndroGoat) - Intentionally vulnerable Android application with lessons on common mobile security flaws.
 - [DIVA Android](https://github.com/payatu/diva-android) - Deliberately insecure Android application used for mobile application security testing.
+- [DVIA-v2](https://github.com/prateek147/DVIA-v2) - Damn Vulnerable iOS App v2, an intentionally vulnerable iOS application for mobile security testing.
 - [ExploitMe Mobile](https://securitycompass.github.io/AndroidLabs/index.html) - Set of labs and an exploitable framework for testing Android applications.
 - [OWASP iGoat](https://github.com/OWASP/igoat) - Deliberately vulnerable iOS application for practicing mobile application security testing.
 
@@ -104,6 +112,7 @@
 
 - [HackSys Extreme Vulnerable Driver](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) - Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.
 - [Microcorruption CTF](https://microcorruption.com/login) - Hardware challenge where a debugger and a device are used to find the input that unlocks the device.
+- [OWASP IoT Goat](https://github.com/OWASP/IoTGoat) - Deliberately insecure IoT firmware that provides a hands-on target for embedded and firmware security testing.
 
 ## Capture the Flag and Wargames
 
@@ -139,6 +148,7 @@
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
 - [Ghamura Labs](https://ghamura.com/labs) - Free browser-based Linux incident response labs on a simulated server, such as finding a crypto miner, tracing an SSH brute-force attack in auth.log and spotting SQL injection in web server logs.
 - [LetsDefend](https://letsdefend.io/) - Blue team training with MITRE ATT&CK-mapped courses and browser-based incident response challenges.
+- [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/) - Hands-on network forensic exercises built around packet captures and quizzes for practicing traffic analysis.
 
 ## Contributing
 

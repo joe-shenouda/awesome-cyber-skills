@@ -1,0 +1,63 @@
+name: Suggest a hands-on project
+description: Propose a new lab, vulnerable application, CTF or cyber range for the list.
+title: "Add: <project name>"
+labels: [suggestion]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Project URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Best category
+      options:
+        - Web Application Security
+        - Cryptography
+        - Active Directory and Identity Security
+        - Cloud and Infrastructure Security
+        - Mobile Security
+        - System and Network Security
+        - Exploit Development and Reverse Engineering
+        - Hardware and Firmware Security
+        - Capture the Flag and Wargames
+        - Blue Team, Incident Response and Digital Forensics
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: practice
+    attributes:
+      label: What can you practice on it?
+      description: One or two sentences describing the environment and exercises.
+    validations:
+      required: true
+  - type: input
+    id: free
+    attributes:
+      label: Is the hands-on part free without a paid subscription?
+      placeholder: Yes / free tier / open source / paid with free demo (explain)
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I opened the link today and confirmed the environment still works.
+          required: true
+        - label: The project is actively maintained or is an intentionally complete environment (e.g. a deliberately vulnerable VM).
+          required: true
+        - label: Practicing on it is legal and the project states its scope or authorization.
+          required: true
+        - label: It is not already on the list (I checked the README).
+          required: true

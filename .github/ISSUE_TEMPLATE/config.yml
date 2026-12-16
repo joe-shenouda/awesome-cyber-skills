@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution guidelines
+    url: https://github.com/joe-shenouda/awesome-cyber-skills/blob/main/contributing.md
+    about: Read the entry criteria before suggesting a project or opening a pull request.

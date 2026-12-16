@@ -1,0 +1,41 @@
+name: Report a dead or outdated link
+description: Name an entry whose link is broken, moved or no longer maintained.
+title: "Dead link: <name>"
+labels: [link-report]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+      placeholder: e.g. Example Lab
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link in the README
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: What happens when you open it?
+      placeholder: e.g. HTTP 404, domain expired, project archived in 2024, redirects to an unrelated page
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Suggested fix
+      options:
+        - Remove the entry
+        - Move to archived-projects.md
+        - Replace with a new URL (paste it above)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      required: false
