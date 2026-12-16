@@ -131,6 +131,7 @@
 
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
+- [Ghamura Labs](https://ghamura.com/labs) - Free browser-based Linux incident response labs on a simulated server, such as finding a crypto miner, tracing an SSH brute-force attack in auth.log and spotting SQL injection in web server logs.
 - [LetsDefend](https://letsdefend.io/) - Blue team training with MITRE ATT&CK-mapped courses and browser-based incident response challenges.
 
 ## Contributing
