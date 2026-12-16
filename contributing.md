@@ -19,6 +19,7 @@ A course qualifies only when it includes executable, hands-on labs. Video-only c
 ## What does not belong
 
 - Content that is unmaintained, archived, deprecated or has no working documentation. Retired projects belong in [archived-projects.md](archived-projects.md).
+- Standalone tools, scanners, exploitation frameworks, emulators and fuzzers. This list curates hands-on environments and targets to practise on; if a project is something you point at a target rather than an environment you practise in, it does not belong here.
 - Near-duplicates of an entry that is already on the list.
 - Anything that needs a paid subscription to reach the exercises, unless the free part is the part you are submitting.
 

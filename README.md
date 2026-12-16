@@ -67,25 +67,36 @@
 
 - [CryptoClub](https://www.cryptoclub.org/) - Interactive cryptography challenges and games that teach ciphers, modular arithmetic and crypto concepts.
 - [CryptoHack](https://cryptohack.org/) - Free platform for learning modern cryptography through challenges that range from classic ciphers to RSA and AES.
+- [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) - Free browser-based cryptography collection with 268 interactive labs and guided learning paths covering encryption, signatures, key exchange, zero knowledge and post-quantum cryptography.
 - [CryptOMG](https://github.com/SpiderLabs/CryptOMG) - Configurable capture the flag test bed that highlights common flaws in cryptographic implementations.
 - [Cryptopals](https://cryptopals.com/) - Practical cryptography challenges that build from basic XOR ciphers to breaking real-world cryptographic systems.
 
 ## Active Directory and Identity Security
 
+- [BadZure](https://github.com/mvelazc0/BadZure) - Terraform-based lab generator that deploys intentionally misconfigured Entra ID tenants and Azure subscriptions for practicing cloud identity attack paths.
 - [DetectionLab](https://github.com/clong/DetectionLab) - Automates a Windows and Active Directory lab with security tooling, logging and detection practice.
+- [EntraGoat](https://github.com/Semperis/EntraGoat) - Deliberately vulnerable Microsoft Entra ID environment that deploys real-world identity misconfigurations and privilege escalation paths into a test tenant.
 - [GOAD](https://github.com/Orange-Cyberdefense/GOAD) - Vulnerable Active Directory environment for practicing penetration testing techniques.
 - [Ludus](https://www.ludus.cloud/) - Cyber range platform for deploying Active Directory and Windows lab environments from templates.
+- [PurpleCloud](https://github.com/iknowjason/PurpleCloud) - Azure and Entra ID cyber range generator with templates for practicing hybrid identity attacks, detection and purple-team scenarios.
 - [VulnAD](https://github.com/safebuffer/vulnerable-AD) - PowerShell scripts that build a deliberately vulnerable Active Directory lab for practicing AD attack and defense.
 
 ## Cloud and Infrastructure Security
 
 - [AWS Goat](https://github.com/ine-labs/AWSGoat) - Deliberately vulnerable AWS infrastructure for practicing cloud penetration testing and privilege escalation.
 - [AzureGoat](https://github.com/ine-labs/AzureGoat) - Deliberately vulnerable Azure infrastructure for practicing cloud penetration testing.
+- [Broken Azure](https://www.brokenazure.cloud/) - Always-online broken-by-design Azure environment with capture-the-flag challenges for practicing Azure cloud security.
+- [CI/CD Goat](https://github.com/cider-security-research/cicd-goat) - Deliberately vulnerable CI/CD environment with hands-on challenges for practicing pipeline attack techniques.
 - [CloudFoxable](https://github.com/BishopFox/cloudfoxable) - Vulnerable-by-design AWS playground for practicing cloud penetration testing with CloudFox.
 - [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) - Vulnerable by design AWS deployment tool for practicing cloud penetration testing.
+- [flAWS](http://flaws.cloud/) - Free AWS security challenge that teaches common cloud misconfigurations across six levels with progressive hints.
+- [flAWS2.cloud](http://flaws2.cloud/) - Serverless-focused AWS security challenge with attacker and defender paths covering Lambda, ECS Fargate and incident-response logs.
 - [GCP Goat](https://github.com/ine-labs/GCPGoat) - Deliberately vulnerable Google Cloud (GCP) infrastructure for practicing cloud penetration testing.
 - [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) - Intentionally vulnerable Kubernetes cluster for practicing Kubernetes security and attack techniques.
+- [OWASP EKS Goat](https://github.com/OWASP/www-project-eks-goat) - Official OWASP project that provides a deliberately vulnerable Amazon EKS cluster and step-by-step labs for practicing AWS and Kubernetes attack and defence techniques.
+- [Pathfinding Labs](https://pathfinding.cloud/labs) - Free browser-playable AWS IAM privilege escalation labs, with source files for deploying the vulnerable environments into your own AWS account.
 - [SadCloud](https://github.com/nccgroup/sadcloud) - Terraform tooling that stands up purposefully insecure cloud infrastructure for attack and defence practice.
+- [Thunder CTF](https://thunder-ctf.cloud/) - Google Cloud Platform security challenge that deploys vulnerable projects on demand and walks through IAM, Compute Engine and Cloud Functions exploits.
 
 ## Mobile Security
 
@@ -94,6 +105,8 @@
 - [DIVA Android](https://github.com/payatu/diva-android) - Deliberately insecure Android application used for mobile application security testing.
 - [DVIA-v2](https://github.com/prateek147/DVIA-v2) - Damn Vulnerable iOS App v2, an intentionally vulnerable iOS application for mobile security testing.
 - [ExploitMe Mobile](https://securitycompass.github.io/AndroidLabs/index.html) - Set of labs and an exploitable framework for testing Android applications.
+- [InsecureBankv2](https://github.com/dineshshetty/Android-InsecureBankv2) - Vulnerable Android banking application for practicing Android application security testing.
+- [OVAA](https://github.com/oversecured/ovaa) - Oversecured Vulnerable Android App with examples of common Android platform vulnerabilities for practicing mobile application testing.
 - [OWASP iGoat](https://github.com/OWASP/igoat) - Deliberately vulnerable iOS application for practicing mobile application security testing.
 
 ## System and Network Security
@@ -101,6 +114,9 @@
 - [Damn Vulnerable Linux](https://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/) - Linux distribution deliberately filled with broken, misconfigured, outdated and exploitable software.
 - [Damn Vulnerable Thick Client App](https://github.com/secvulture/dvta) - Vulnerable thick client application written in C# and .NET.
 - [Gracefully Vulnerable Virtual Machine](https://www.vulnhub.com/entry/seattle-v03,145/) - Pen testing scenario virtual machine that simulates a simple e-commerce site with a number of known web flaws.
+- [GRFICSv3](https://github.com/Fortiphyd/GRFICSv3) - Containerized OT and ICS cyber-physical security lab that simulates a chemical plant with industrial protocols, engineering tools and attacker infrastructure.
+- [HackMyVM](https://hackmyvm.eu/) - Platform with hundreds of vulnerable virtual machines, challenges and labs for practicing network penetration testing.
+- [ICSim](https://github.com/zombieCraig/ICSim) - Instrument cluster simulator that creates a virtual CAN bus for practicing automotive network sniffing, message injection and reverse engineering.
 - [Metasploitable 3](https://github.com/rapid7/metasploitable3) - Virtual machine built from the ground up with a large number of security vulnerabilities.
 - [PwnOS](https://www.vulnhub.com/entry/pwnos-20-pre-release,34/) - Operating system that is vulnerable by design and can be compromised in several ways.
 - [Scene One](https://www.vulnhub.com/entry/21ltr-scene-1,3/) - Penetration testing scenario distributed as a live CD.
@@ -111,14 +127,23 @@
 
 - [Crackmes.one](https://crackmes.one/) - Community-driven place to download crackmes and improve reverse engineering skills.
 - [Exploit Exercises](https://exploit-exercises.com/) - Virtual machines and challenges covering privilege escalation, vulnerability analysis, exploit development and reverse engineering.
+- [Flare-On](https://flare-on.com/) - Annual reverse engineering challenge from Mandiant's FLARE team with past challenges and solutions available for practice.
+- [KernelCTF](https://github.com/google/security-research/tree/master/pocs/linux/kernelctf) - Google's kernelCTF challenge with vulnerable Linux kernel images and public exploit submissions for practicing kernel exploitation.
+- [Nightmare](https://github.com/guyinatuxedo/nightmare) - Introductory binary exploitation and reverse engineering course built around more than 90 capture-the-flag challenges.
 - [OWASP MASTG Crackmes](https://github.com/OWASP/mastg/tree/master/Crackmes) - Reverse engineering and cracking challenges for Android and iOS applications.
 - [Reversing.kr](https://reversing.kr) - Challenges that test cracking and reverse engineering skills.
+- [ROP Emporium](https://ropemporium.com/) - Progressive challenges that teach return-oriented programming on 32-bit and 64-bit binaries.
 
 ## Hardware and Firmware Security
 
+- [BLE CTF](https://github.com/hackgnar/ble_ctf) - Open-source Bluetooth Low Energy capture-the-flag firmware for ESP32 boards that teaches GATT server discovery, characteristic enumeration and BLE client interaction.
+- [Damn Vulnerable ICS Firmware](https://github.com/TartarusLabs/damn-vulnerable-ics-firmware) - Self-contained static firmware reverse engineering challenges built around three deliberately vulnerable ICS and OT device images.
+- [Emproof Firmware Reverse Engineering Workshop](https://github.com/emproof-com/workshop_firmware_reverse_engineering) - Self-study firmware reverse engineering workshop with slides, a Docker lab environment and practical tasks covering ELF analysis, embedded Linux firmware unpacking, bare-metal analysis and obfuscation.
+- [Espilon Learn](https://learn.espilon.net/learn) - Free hardware, IoT and OT security training platform with lessons, standalone challenges and hands-on labs covering UART, SPI, I2C, JTAG, firmware reversing, ESP32 and ICS protocols.
 - [HackSys Extreme Vulnerable Driver](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) - Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.
 - [Microcorruption CTF](https://microcorruption.com/login) - Hardware challenge where a debugger and a device are used to find the input that unlocks the device.
 - [OWASP IoT Goat](https://github.com/OWASP/IoTGoat) - Deliberately insecure IoT firmware that provides a hands-on target for embedded and firmware security testing.
+- [RHme Hardware CTF](https://github.com/Keysight/Rhme-2016) - Low-level embedded hardware capture-the-flag challenges distributed as Arduino binaries for Arduino Nano and Uno boards.
 
 ## Capture the Flag and Wargames
 
@@ -152,9 +177,13 @@
 
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
+- [DFIR Madness](https://dfirmadness.com/) - Free DFIR case images and hands-on lab exercises covering disk analysis, timeline analysis, memory and network forensics.
 - [Ghamura Labs](https://ghamura.com/labs) - Free browser-based Linux incident response labs on a simulated server, such as finding a crypto miner, tracing an SSH brute-force attack in auth.log and spotting SQL injection in web server logs.
+- [KC7 Cyber](https://www.kc7cyber.com/) - Free investigation game with realistic intrusion cases where players query logs and analyse evidence to solve the story.
 - [LetsDefend](https://letsdefend.io/) - Blue team training with MITRE ATT&CK-mapped courses and browser-based incident response challenges.
 - [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/) - Hands-on network forensic exercises built around packet captures and quizzes for practicing traffic analysis.
+- [MemLabs](https://github.com/stuxnet999/MemLabs) - Memory forensics capture-the-flag labs with memory dumps and progressive challenges solved with tools such as Volatility.
+- [Splunk Boss of the SOC (BOTS) v3](https://github.com/splunk/botsv3) - Realistic security dataset and capture-the-flag exercises for practicing SIEM threat hunting and incident investigation with Splunk.
 
 ## Contributing
 

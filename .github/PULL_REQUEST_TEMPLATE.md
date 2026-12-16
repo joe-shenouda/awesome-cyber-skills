@@ -5,6 +5,7 @@
 ## Checklist
 
 - [ ] The project lets you perform a practical exercise, not just read about one.
+- [ ] The project is a hands-on environment or target, not a standalone tool or framework.
 - [ ] Practicing on it is legal, and the project provides a sandbox, a scope statement or an explicit authorization.
 - [ ] The project is actively maintained or is an intentionally complete environment that still works.
 - [ ] The link points at the project itself, not a blog post, download mirror or link aggregator.
