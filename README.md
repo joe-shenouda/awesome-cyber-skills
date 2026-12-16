@@ -176,3 +176,14 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) b
 - [Archived projects](https://github.com/joe-shenouda/awesome-cyber-skills/blob/main/archived-projects.md) - Lists the environments that are no longer maintained.
 - Entries have been contributed by [foleranser](https://github.com/foleranser), [filinpavel](https://github.com/filinpavel), [BenDrysdale](https://github.com/BenDrysdale), [HrushikeshK](https://github.com/HrushikeshK), [deveyNull](https://github.com/deveyNull), [nirmalunagar](https://github.com/nirmalunagar), [roya0045](https://github.com/roya0045), [photoelf](https://github.com/photoelf), [AverageS](https://github.com/AverageS), [pentesttools-com](https://github.com/pentesttools-com) and [Warxim](https://github.com/Warxim).
 - The list is maintained by Joseph Shenouda on [LinkedIn](https://www.linkedin.com/in/josephshenouda/), [X](https://x.com/JoeyShenouda) and [Shenouda.nl](https://www.shenouda.nl).
+
+## Roadmap
+
+- [ ] Keep expanding Hardware and Firmware Security, Cryptography and Active Directory with verified hands-on labs.
+- [ ] Run the weekly link-check workflow and resolve link-report issues promptly.
+- [ ] Add more blue-team investigation and DFIR ranges.
+- [ ] Grow the contributor community through Discussions, issue forms and good-first-issue tasks.
+
+## Contributors
+
+Thanks to everyone who suggested, reviewed and corrected entries in this list. New contributors are welcome: start with a good-first-issue task, read contributing.md, and open a pull request or start a thread in Discussions.
