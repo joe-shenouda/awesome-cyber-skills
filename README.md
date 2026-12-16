@@ -39,7 +39,9 @@
 - [Hacker101](https://www.hacker101.com/) - Free web security class from HackerOne with an always-on capture the flag to practise bug-bounty skills on.
 - [Hackxor](https://hackxor.net/) - Web application hacking game where levels progress from basic to realistic web vulnerabilities.
 - [Java Vulnerable Lab](https://github.com/CSPF-Founder/JavaVulnerableLab) - Vulnerable Java web application for practicing web application security.
-- [OWASP Mutillidae II](https://owasp.org/www-project-mutillidae-ii/) - Free and open source deliberately vulnerable web application that provides a target for web security practice.
+- [OWASP Juice Shop](https://owasp.org/projects/juice-shop) - Deliberately insecure modern web application built with Node.js, Express and Angular for practicing OWASP Top 10 vulnerabilities.
+- [OWASP Mutillidae II](https://owasp.org/projects/mutillidae-ii) - Free and open source deliberately vulnerable web application that provides a target for web security practice.
+- [OWASP WebGoat](https://github.com/WebGoat/WebGoat) - Deliberately insecure Java web application maintained by OWASP with guided lessons on common web vulnerabilities.
 - [Pentest-Ground](https://pentest-ground.com) - Playground of deliberately vulnerable web applications and network services.
 - [PentesterLab](https://pentesterlab.com/exercises/) - Hands-on exercises that take a SQL injection from the first request to a system shell.
 - [Peruggia](https://sourceforge.net/projects/peruggia/) - Safe and legal environment for learning common attacks on web applications, disguised as an image gallery.
@@ -47,7 +49,7 @@
 - [Ratchet Station](https://ratchetstation.dev) - Open-source, deliberately vulnerable web application with a live, in-scope target where each captured OWASP Top 10 flag is patched and the next version ships harder.
 - [SecuriBench Micro](https://github.com/too4words/securibench-micro) - Small test cases for exercising the different parts of a static security analyzer.
 - [Sentinel Testbed](https://github.com/dobin/SentinelTestbed) - Vulnerable website that is used to test Sentinel features.
-- [SocketToMe](https://digi.ninja/projects/sockettome.php) - Small application for testing web socket handling.
+- [SocketToMe](https://digi.ninja/projects/sockettome) - Small application for testing web socket handling.
 - [SQLI Labs](https://github.com/Audi-1/sqli-labs) - Labs for testing error-based, boolean-based and time-based SQL injection.
 - [techlogia Lab](https://techlogia.de/en/lab) - Browser-based hacking lab covering Linux server hardening, the OWASP Top 10 and privacy-aware operations.
 - [The ButterFly Security Project](https://sourceforge.net/projects/thebutterflytmp/) - Educational environment that shows common web application and PHP vulnerabilities and how they are mitigated.
@@ -59,15 +61,19 @@
 
 - [CryptoHack](https://cryptohack.org/) - Free platform for learning modern cryptography through challenges that range from classic ciphers to RSA and AES.
 - [CryptOMG](https://github.com/SpiderLabs/CryptOMG) - Configurable capture the flag test bed that highlights common flaws in cryptographic implementations.
+- [Cryptopals](https://cryptopals.com/) - Practical cryptography challenges that build from basic XOR ciphers to breaking real-world cryptographic systems.
 
 ## Active Directory and Identity Security
 
 - [GOAD](https://github.com/Orange-Cyberdefense/GOAD) - Vulnerable Active Directory environment for practicing penetration testing techniques.
+- [VulnAD](https://github.com/safebuffer/vulnerable-AD) - PowerShell scripts that build a deliberately vulnerable Active Directory lab for practicing AD attack and defense.
 
 ## Cloud and Infrastructure Security
 
+- [AWS Goat](https://github.com/ine-labs/AWSGoat) - Deliberately vulnerable AWS infrastructure for practicing cloud penetration testing and privilege escalation.
 - [AzureGoat](https://github.com/ine-labs/AzureGoat) - Deliberately vulnerable Azure infrastructure for practicing cloud penetration testing.
 - [CloudGoat](https://github.com/RhinoSecurityLabs/cloudgoat) - Vulnerable by design AWS deployment tool for practicing cloud penetration testing.
+- [Kubernetes Goat](https://github.com/madhuakula/kubernetes-goat) - Intentionally vulnerable Kubernetes cluster for practicing Kubernetes security and attack techniques.
 
 ## Mobile Security
 
@@ -101,11 +107,11 @@
 
 ## Capture the Flag and Wargames
 
-- [Arizona Cyber Warfare Range](http://azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
-- [CTFlearn](https://ctflearn.com/) - Beginner-friendly capture the flag platform with hundreds of free challenges across crypto, forensics, web, reversing and stego.
+- [Arizona Cyber Warfare Range](https://www.azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
 - [CyberTalents](https://cybertalents.com/) - Global platform where security talents can practice, compete and rank through free challenges and courses.
 - [CyLab Security Academy](https://picoctf.org/) - Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [Defbox](https://defbox.io/) - Platform that simulates real-life cyber threats in a safe environment.
+- [Defend the Web](https://defendtheweb.net/) - Hacking challenges covering many aspects of security across more than 50 levels, formerly known as HackThis.
 - [EchoCTF](https://echoctf.com/) - Cyber range that runs capture the flag challenges on real IT infrastructure.
 - [GoatseLinux](https://neutronstar.org/goatselinux.html) - VMware image that can be run for penetration testing purposes.
 - [Hack The Box](https://www.hackthebox.com/) - Cybersecurity training platform with hands-on penetration testing labs and challenges.
@@ -113,8 +119,8 @@
 - [Hack This Site](https://www.hackthissite.org/) - Hacking games with many levels, articles and an active community forum.
 - [HackerTest](https://www.hackertest.net/) - Online hacker simulation with 20 levels.
 - [Hacking-Lab](https://gorilla.hacking-lab.com/) - Online platform for ethical hacking and security challenges with labs for the European Cyber Security Challenge.
-- [HackThis](https://www.hackthis.co.uk/) - Hacking challenges covering many aspects of security across more than 50 levels.
-- [MysteryTwister C3](https://www.mysterytwisterc3.org/en/) - Crypto challenges that range from the simple Caesar cipher all the way to modern AES.
+- [Hackropole](https://hackropole.fr/en/) - Replayable France Cybersecurity Challenge (FCSC) challenges from ANSSI with public writeups.
+- [MysteryTwister C3](https://mysterytwister.org/) - Crypto challenges that range from the simple Caesar cipher all the way to modern AES.
 - [OverTheWire](https://overthewire.org/wargames/) - Wargames that teach security concepts through games that get harder as you progress.
 - [OWASP Broken Web Applications](https://sourceforge.net/projects/owaspbwa/) - Collection of vulnerable web applications distributed as a virtual machine.
 - [pwn.college](https://pwn.college/) - Hands-on cybersecurity education platform that covers everything from Linux basics to memory corruption and exploitation.
@@ -142,7 +148,6 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) b
 
 - Related lists:
 - [Awesome Android Security](https://github.com/ashishb/android-security-awesome#readme) - Android security resources.
-- [Awesome AppSec](https://github.com/paragonie/awesome-appsec#readme) - Application security resources.
 - [Awesome CTF](https://github.com/apsdehal/awesome-ctf#readme) - Capture the flag frameworks, libraries and resources.
 - [Awesome Cybersecurity Blue Team](https://github.com/fabacab/awesome-cybersecurity-blueteam#readme) - Resources and tools for cybersecurity blue teams.
 - [Awesome Cyber Security University](https://github.com/brootware/awesome-cyber-security-university#readme) - Free educational resources that focus on learning by doing.
@@ -156,4 +161,4 @@ Contributions are welcome! Read the [contribution guidelines](contributing.md) b
 - [Learning resources](https://github.com/joe-shenouda/awesome-cyber-skills/blob/main/learning-resources.md) - Collects the courses, knowledge bases and reference material that do not provide a hands-on environment.
 - [Archived projects](https://github.com/joe-shenouda/awesome-cyber-skills/blob/main/archived-projects.md) - Lists the environments that are no longer maintained.
 - Entries have been contributed by [foleranser](https://github.com/foleranser), [filinpavel](https://github.com/filinpavel), [BenDrysdale](https://github.com/BenDrysdale), [HrushikeshK](https://github.com/HrushikeshK), [deveyNull](https://github.com/deveyNull), [nirmalunagar](https://github.com/nirmalunagar), [roya0045](https://github.com/roya0045), [photoelf](https://github.com/photoelf), [AverageS](https://github.com/AverageS), [pentesttools-com](https://github.com/pentesttools-com) and [Warxim](https://github.com/Warxim).
-- The list is maintained by Joseph Shenouda on [LinkedIn](https://www.linkedin.com/in/josephshenouda/), [X](https://twitter.com/JoeyShenouda) and [Shenouda.nl](https://www.shenouda.nl).
+- The list is maintained by Joseph Shenouda on [LinkedIn](https://www.linkedin.com/in/josephshenouda/), [X](https://x.com/JoeyShenouda) and [Shenouda.nl](https://www.shenouda.nl).
