@@ -26,3 +26,4 @@ These resources support cybersecurity study but do not give you an environment i
 - [HackTricks](https://hacktricks.wiki/) - Pentesting knowledge base covering web, cloud, binary exploitation and privilege escalation.
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) - Comprehensive guide to testing the security of web applications and web services.
 - [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) - List of useful payloads and bypass techniques for web application security testing.
+- [The Threat Wire](https://www.thethreatwire.com/) - Free live cyber-threat news wire that verifies breaking stories against primary sources, stamping every story VERIFIED or UNVERIFIED; includes a live outage truth board, a CISA KEV tracker, and federal .gov agency watch across 97 live feeds and 47 federal sources — a worked example of a verification-first incident workflow.
