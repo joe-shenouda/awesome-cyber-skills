@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Awesome Cyber Skills in your work or teaching, please cite it as below."
+type: software
+title: "Awesome Cyber Skills"
+abstract: "Curated hands-on cybersecurity labs, vulnerable applications and cyber ranges for practicing offensive and defensive security skills."
+authors:
+  - family-names: Shenouda
+    given-names: Joe
+    website: "https://www.shenouda.nl"
+repository-code: "https://github.com/joe-shenouda/awesome-cyber-skills"
+url: "https://github.com/joe-shenouda/awesome-cyber-skills"
+license: CC0-1.0
+version: "2026.12.15"
+date-released: "2026-12-15"
+keywords:
+  - cybersecurity
+  - awesome-list
+  - labs
+  - ctf
+  - training

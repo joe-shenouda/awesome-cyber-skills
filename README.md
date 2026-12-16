@@ -1,5 +1,7 @@
 # Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml)
 
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
+
 <a href="https://github.com/joe-shenouda/awesome-cyber-skills">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/24913656/230711569-50e16175-47f1-4073-9fff-ad3008541036.png">
