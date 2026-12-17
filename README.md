@@ -70,6 +70,9 @@
 - [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) - Free browser-based cryptography collection with 268 interactive labs and guided learning paths covering encryption, signatures, key exchange, zero knowledge and post-quantum cryptography.
 - [CryptOMG](https://github.com/SpiderLabs/CryptOMG) - Configurable capture the flag test bed that highlights common flaws in cryptographic implementations.
 - [Cryptopals](https://cryptopals.com/) - Practical cryptography challenges that build from basic XOR ciphers to breaking real-world cryptographic systems.
+- [ID0-RSA](https://id0-rsa.pub/) - Collection of programming-based applied cryptography challenges focusing on flawed cipher, RSA and signature implementations.
+- [TU Darmstadt Lattice Challenge](https://www.latticechallenge.org/) - Downloadable shortest-vector, ideal-lattice and learning-with-errors problem instances with online solution verification for practicing lattice-based cryptography.
+- [ZK Hack Puzzles](https://zkhack.dev/puzzles) - Bug-hunting puzzles built with Rust and arkworks for finding and exploiting flaws in zero-knowledge protocols.
 
 ## Active Directory and Identity Security
 
