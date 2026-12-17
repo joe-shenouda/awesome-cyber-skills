@@ -73,6 +73,7 @@
 
 ## Active Directory and Identity Security
 
+- [Attack Range](https://github.com/splunk/attack_range) - Splunk-maintained lab builder that deploys an instrumented Windows Active Directory domain with Splunk logging, locally or in the cloud, for simulating attacks and practicing detection engineering.
 - [BadZure](https://github.com/mvelazc0/BadZure) - Terraform-based lab generator that deploys intentionally misconfigured Entra ID tenants and Azure subscriptions for practicing cloud identity attack paths.
 - [DetectionLab](https://github.com/clong/DetectionLab) - Automates a Windows and Active Directory lab with security tooling, logging and detection practice.
 - [EntraGoat](https://github.com/Semperis/EntraGoat) - Deliberately vulnerable Microsoft Entra ID environment that deploys real-world identity misconfigurations and privilege escalation paths into a test tenant.
