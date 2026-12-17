@@ -14,6 +14,10 @@ These projects were part of the list at one point, but their repositories have b
 - [OWASP GoatDroid](https://github.com/nvisium-jack-mannino/OWASP-GoatDroid-Project) - Self-contained training environment for Android security, explicitly marked as no longer maintained.
 - [XVWA](https://github.com/s4n7h0/xvwa) - Badly coded PHP and MySQL application for learning application security, repository archived by its owner.
 
+## Unmaintained Projects
+
+- [DetectionLab](https://github.com/clong/DetectionLab) - Automates a Windows and Active Directory lab with security tooling, logging and detection practice; the project README states it has not been actively maintained since 2023-01-01.
+
 ## Retired or Offline Projects
 
 - [Dareyourmind](https://web.archive.org/web/20170618221231/http://www.dareyourmind.net/) - Online hacking challenge game, reachable only through an archive snapshot.
