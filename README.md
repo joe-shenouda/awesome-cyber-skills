@@ -13,9 +13,9 @@
 ## Contents
 
 <!-- CONTENTS:START -->
-**10 domains · 129 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**10 domains · 130 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
-- [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-31%20labs-2563eb?style=flat-square)](#web-application-security)
+- [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-32%20labs-2563eb?style=flat-square)](#web-application-security)
 - [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
 - [![Active Directory and Identity Security](https://img.shields.io/badge/3%20%C2%B7%20Active%20Directory%20and%20Identity%20Security-7%20labs-0f766e?style=flat-square)](#active-directory-and-identity-security)
 - [![Cloud and Infrastructure Security](https://img.shields.io/badge/4%20%C2%B7%20Cloud%20and%20Infrastructure%20Security-14%20labs-0ea5e9?style=flat-square)](#cloud-and-infrastructure-security)
@@ -29,7 +29,7 @@
 - [![Contributors](https://img.shields.io/badge/Contributors-thanks-57606a?style=flat-square)](#contributors)
 
 <details>
-<summary>🕸️ <b>1. Web Application Security</b> — 31 labs</summary>
+<summary>🕸️ <b>1. Web Application Security</b> — 32 labs</summary>
 <ul>
 <li><a href="https://github.com/psiinon/bodgeit">BodgeIt Store</a></li>
 <li><a href="https://www.bugbountyhunter.com/">Bug Bounty Hunter</a></li>
@@ -45,6 +45,7 @@
 <li><a href="https://www.hacker101.com/">Hacker101</a></li>
 <li><a href="https://hackxor.net/">Hackxor</a></li>
 <li><a href="https://github.com/CSPF-Founder/JavaVulnerableLab">Java Vulnerable Lab</a></li>
+<li><a href="https://github.com/OWASP/crAPI">OWASP crAPI</a></li>
 <li><a href="https://owasp.org/projects/juice-shop">OWASP Juice Shop</a></li>
 <li><a href="https://owasp.org/projects/mutillidae-ii">OWASP Mutillidae II</a></li>
 <li><a href="https://github.com/WebGoat/WebGoat">OWASP WebGoat</a></li>
@@ -235,6 +236,7 @@
 - [Hacker101](https://www.hacker101.com/) - Free web security class from HackerOne with an always-on capture the flag to practise bug-bounty skills on.
 - [Hackxor](https://hackxor.net/) - Web application hacking game where levels progress from basic to realistic web vulnerabilities.
 - [Java Vulnerable Lab](https://github.com/CSPF-Founder/JavaVulnerableLab) - Vulnerable Java web application for practicing web application security.
+- [OWASP crAPI](https://github.com/OWASP/crAPI) - Deliberately vulnerable API for learning and testing API security.
 - [OWASP Juice Shop](https://owasp.org/projects/juice-shop) - Deliberately insecure modern web application built with Node.js, Express and Angular for practicing OWASP Top 10 vulnerabilities.
 - [OWASP Mutillidae II](https://owasp.org/projects/mutillidae-ii) - Free and open source deliberately vulnerable web application that provides a target for web security practice.
 - [OWASP WebGoat](https://github.com/WebGoat/WebGoat) - Deliberately insecure Java web application maintained by OWASP with guided lessons on common web vulnerabilities.
