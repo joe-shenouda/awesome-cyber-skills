@@ -1,8 +1,4 @@
-# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml)
-
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/joe-shenouda/awesome-cyber-skills/badge)](https://securityscorecards.dev/viewer/?uri=github.com/joe-shenouda/awesome-cyber-skills)
-
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
+# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE) [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/joe-shenouda/awesome-cyber-skills/badge)](https://securityscorecards.dev/viewer/?uri=github.com/joe-shenouda/awesome-cyber-skills)
 
 <a href="https://github.com/joe-shenouda/awesome-cyber-skills">
   <picture>
@@ -16,18 +12,212 @@
 
 ## Contents
 
-- [Web Application Security](#web-application-security)
-- [Cryptography](#cryptography)
-- [Active Directory and Identity Security](#active-directory-and-identity-security)
-- [Cloud and Infrastructure Security](#cloud-and-infrastructure-security)
-- [Mobile Security](#mobile-security)
-- [System and Network Security](#system-and-network-security)
-- [Exploit Development and Reverse Engineering](#exploit-development-and-reverse-engineering)
-- [Hardware and Firmware Security](#hardware-and-firmware-security)
-- [Capture the Flag and Wargames](#capture-the-flag-and-wargames)
-- [Blue Team, Incident Response and Digital Forensics](#blue-team-incident-response-and-digital-forensics)
-- [Roadmap](#roadmap)
-- [Contributors](#contributors)
+<!-- CONTENTS:START -->
+**10 domains · 129 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+
+- [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-31%20labs-2563eb?style=flat-square)](#web-application-security)
+- [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
+- [![Active Directory and Identity Security](https://img.shields.io/badge/3%20%C2%B7%20Active%20Directory%20and%20Identity%20Security-7%20labs-0f766e?style=flat-square)](#active-directory-and-identity-security)
+- [![Cloud and Infrastructure Security](https://img.shields.io/badge/4%20%C2%B7%20Cloud%20and%20Infrastructure%20Security-14%20labs-0ea5e9?style=flat-square)](#cloud-and-infrastructure-security)
+- [![Mobile Security](https://img.shields.io/badge/5%20%C2%B7%20Mobile%20Security-8%20labs-db2777?style=flat-square)](#mobile-security)
+- [![System and Network Security](https://img.shields.io/badge/6%20%C2%B7%20System%20and%20Network%20Security-11%20labs-059669?style=flat-square)](#system-and-network-security)
+- [![Exploit Development and Reverse Engineering](https://img.shields.io/badge/7%20%C2%B7%20Exploit%20Development%20and%20Reverse%20Engineering-8%20labs-ea580c?style=flat-square)](#exploit-development-and-reverse-engineering)
+- [![Hardware and Firmware Security](https://img.shields.io/badge/8%20%C2%B7%20Hardware%20and%20Firmware%20Security-8%20labs-b45309?style=flat-square)](#hardware-and-firmware-security)
+- [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-25%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
+- [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-9%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
+- [![Roadmap](https://img.shields.io/badge/Roadmap-next%20steps-57606a?style=flat-square)](#roadmap)
+- [![Contributors](https://img.shields.io/badge/Contributors-thanks-57606a?style=flat-square)](#contributors)
+
+<details>
+<summary>🕸️ <b>1. Web Application Security</b> — 31 labs</summary>
+<ul>
+<li><a href="https://github.com/psiinon/bodgeit">BodgeIt Store</a></li>
+<li><a href="https://www.bugbountyhunter.com/">Bug Bounty Hunter</a></li>
+<li><a href="https://www.itsecgames.com/">bWAPP</a></li>
+<li><a href="https://github.com/commixproject/commix-testbed">Commix Testbed</a></li>
+<li><a href="https://github.com/stamparm/DSVW">Damn Small Vulnerable Web</a></li>
+<li><a href="https://github.com/silentsignal/damn-vulnerable-stateful-web-app">Damn Vulnerable Stateful Web App</a></li>
+<li><a href="https://github.com/digininja/DVWA">Damn Vulnerable Web App</a></li>
+<li><a href="https://github.com/interference-security/DVWS">Damn Vulnerable Web Sockets</a></li>
+<li><a href="https://github.com/skepticfx/damnvulnerable.me">Damnvulnerable.me</a></li>
+<li><a href="https://sourceforge.net/projects/exploitcoilvuln/">exploit.co.il Vulnerable Web App</a></li>
+<li><a href="https://google-gruyere.appspot.com/">Google Gruyere</a></li>
+<li><a href="https://www.hacker101.com/">Hacker101</a></li>
+<li><a href="https://hackxor.net/">Hackxor</a></li>
+<li><a href="https://github.com/CSPF-Founder/JavaVulnerableLab">Java Vulnerable Lab</a></li>
+<li><a href="https://owasp.org/projects/juice-shop">OWASP Juice Shop</a></li>
+<li><a href="https://owasp.org/projects/mutillidae-ii">OWASP Mutillidae II</a></li>
+<li><a href="https://github.com/WebGoat/WebGoat">OWASP WebGoat</a></li>
+<li><a href="https://pentest-ground.com">Pentest-Ground</a></li>
+<li><a href="https://pentesterlab.com/exercises/">PentesterLab</a></li>
+<li><a href="https://sourceforge.net/projects/peruggia/">Peruggia</a></li>
+<li><a href="https://portswigger.net/web-security">PortSwigger Web Security Academy</a></li>
+<li><a href="https://ratchetstation.dev">Ratchet Station</a></li>
+<li><a href="https://github.com/too4words/securibench-micro">SecuriBench Micro</a></li>
+<li><a href="https://github.com/dobin/SentinelTestbed">Sentinel Testbed</a></li>
+<li><a href="https://digi.ninja/projects/sockettome">SocketToMe</a></li>
+<li><a href="https://github.com/Audi-1/sqli-labs">SQLI Labs</a></li>
+<li><a href="https://techlogia.de/en/lab">techlogia Lab</a></li>
+<li><a href="https://sourceforge.net/projects/thebutterflytmp/">The ButterFly Security Project</a></li>
+<li><a href="https://github.com/cr0hn/vulnerable-node">Vulnerable Node</a></li>
+<li><a href="https://github.com/adamdoupe/WackoPicko">WackoPicko</a></li>
+<li><a href="https://xss-game.appspot.com/">XSS Game</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🔐 <b>2. Cryptography</b> — 8 labs</summary>
+<ul>
+<li><a href="https://www.cryptoclub.org/">CryptoClub</a></li>
+<li><a href="https://cryptohack.org/">CryptoHack</a></li>
+<li><a href="https://crypto-lab.systemslibrarian.dev/">Crypto Lab</a></li>
+<li><a href="https://github.com/SpiderLabs/CryptOMG">CryptOMG</a></li>
+<li><a href="https://cryptopals.com/">Cryptopals</a></li>
+<li><a href="https://id0-rsa.pub/">ID0-RSA</a></li>
+<li><a href="https://www.latticechallenge.org/">TU Darmstadt Lattice Challenge</a></li>
+<li><a href="https://zkhack.dev/puzzles">ZK Hack Puzzles</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🪪 <b>3. Active Directory and Identity Security</b> — 7 labs</summary>
+<ul>
+<li><a href="https://github.com/splunk/attack_range">Attack Range</a></li>
+<li><a href="https://github.com/mvelazc0/BadZure">BadZure</a></li>
+<li><a href="https://github.com/Semperis/EntraGoat">EntraGoat</a></li>
+<li><a href="https://github.com/Orange-Cyberdefense/GOAD">GOAD</a></li>
+<li><a href="https://www.ludus.cloud/">Ludus</a></li>
+<li><a href="https://github.com/iknowjason/PurpleCloud">PurpleCloud</a></li>
+<li><a href="https://github.com/safebuffer/vulnerable-AD">VulnAD</a></li>
+</ul>
+</details>
+
+<details>
+<summary>☁️ <b>4. Cloud and Infrastructure Security</b> — 14 labs</summary>
+<ul>
+<li><a href="https://github.com/ine-labs/AWSGoat">AWS Goat</a></li>
+<li><a href="https://github.com/ine-labs/AzureGoat">AzureGoat</a></li>
+<li><a href="https://www.brokenazure.cloud/">Broken Azure</a></li>
+<li><a href="https://github.com/cider-security-research/cicd-goat">CI/CD Goat</a></li>
+<li><a href="https://github.com/BishopFox/cloudfoxable">CloudFoxable</a></li>
+<li><a href="https://github.com/RhinoSecurityLabs/cloudgoat">CloudGoat</a></li>
+<li><a href="http://flaws.cloud/">flAWS</a></li>
+<li><a href="http://flaws2.cloud/">flAWS2.cloud</a></li>
+<li><a href="https://github.com/ine-labs/GCPGoat">GCP Goat</a></li>
+<li><a href="https://github.com/madhuakula/kubernetes-goat">Kubernetes Goat</a></li>
+<li><a href="https://github.com/OWASP/www-project-eks-goat">OWASP EKS Goat</a></li>
+<li><a href="https://pathfinding.cloud/labs">Pathfinding Labs</a></li>
+<li><a href="https://github.com/nccgroup/sadcloud">SadCloud</a></li>
+<li><a href="https://thunder-ctf.cloud/">Thunder CTF</a></li>
+</ul>
+</details>
+
+<details>
+<summary>📱 <b>5. Mobile Security</b> — 8 labs</summary>
+<ul>
+<li><a href="https://github.com/logicalhacking/DVHMA">Damn Vulnerable Hybrid Mobile App</a></li>
+<li><a href="https://github.com/satishpatnayak/AndroGoat">AndroGoat</a></li>
+<li><a href="https://github.com/payatu/diva-android">DIVA Android</a></li>
+<li><a href="https://github.com/prateek147/DVIA-v2">DVIA-v2</a></li>
+<li><a href="https://securitycompass.github.io/AndroidLabs/index.html">ExploitMe Mobile</a></li>
+<li><a href="https://github.com/dineshshetty/Android-InsecureBankv2">InsecureBankv2</a></li>
+<li><a href="https://github.com/oversecured/ovaa">OVAA</a></li>
+<li><a href="https://github.com/OWASP/igoat">OWASP iGoat</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🌐 <b>6. System and Network Security</b> — 11 labs</summary>
+<ul>
+<li><a href="https://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/">Damn Vulnerable Linux</a></li>
+<li><a href="https://github.com/secvulture/dvta">Damn Vulnerable Thick Client App</a></li>
+<li><a href="https://www.vulnhub.com/entry/seattle-v03,145/">Gracefully Vulnerable Virtual Machine</a></li>
+<li><a href="https://github.com/Fortiphyd/GRFICSv3">GRFICSv3</a></li>
+<li><a href="https://hackmyvm.eu/">HackMyVM</a></li>
+<li><a href="https://github.com/zombieCraig/ICSim">ICSim</a></li>
+<li><a href="https://github.com/rapid7/metasploitable3">Metasploitable 3</a></li>
+<li><a href="https://www.vulnhub.com/entry/pwnos-20-pre-release,34/">PwnOS</a></li>
+<li><a href="https://www.vulnhub.com/entry/21ltr-scene-1,3/">Scene One</a></li>
+<li><a href="https://seedsecuritylabs.org/">SEED Labs</a></li>
+<li><a href="https://www.vulnhub.com/">VulnHub</a></li>
+</ul>
+</details>
+
+<details>
+<summary>⚙️ <b>7. Exploit Development and Reverse Engineering</b> — 8 labs</summary>
+<ul>
+<li><a href="https://crackmes.one/">Crackmes.one</a></li>
+<li><a href="https://exploit-exercises.com/">Exploit Exercises</a></li>
+<li><a href="https://flare-on.com/">Flare-On</a></li>
+<li><a href="https://github.com/google/security-research/tree/master/pocs/linux/kernelctf">KernelCTF</a></li>
+<li><a href="https://github.com/guyinatuxedo/nightmare">Nightmare</a></li>
+<li><a href="https://github.com/OWASP/mastg/tree/master/Crackmes">OWASP MASTG Crackmes</a></li>
+<li><a href="https://reversing.kr">Reversing.kr</a></li>
+<li><a href="https://ropemporium.com/">ROP Emporium</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🔌 <b>8. Hardware and Firmware Security</b> — 8 labs</summary>
+<ul>
+<li><a href="https://github.com/hackgnar/ble_ctf">BLE CTF</a></li>
+<li><a href="https://github.com/TartarusLabs/damn-vulnerable-ics-firmware">Damn Vulnerable ICS Firmware</a></li>
+<li><a href="https://github.com/emproof-com/workshop_firmware_reverse_engineering">Emproof Firmware Reverse Engineering Workshop</a></li>
+<li><a href="https://learn.espilon.net/learn">Espilon Learn</a></li>
+<li><a href="https://github.com/hacksysteam/HackSysExtremeVulnerableDriver">HackSys Extreme Vulnerable Driver</a></li>
+<li><a href="https://microcorruption.com/login">Microcorruption CTF</a></li>
+<li><a href="https://github.com/OWASP/IoTGoat">OWASP IoT Goat</a></li>
+<li><a href="https://github.com/Keysight/Rhme-2016">RHme Hardware CTF</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🚩 <b>9. Capture the Flag and Wargames</b> — 25 labs</summary>
+<ul>
+<li><a href="https://www.azcwr.org/">Arizona Cyber Warfare Range</a></li>
+<li><a href="https://cybertalents.com/">CyberTalents</a></li>
+<li><a href="https://picoctf.org/">CyLab Security Academy</a></li>
+<li><a href="https://defbox.io/">Defbox</a></li>
+<li><a href="https://defendtheweb.net/">Defend the Web</a></li>
+<li><a href="https://echoctf.com/">EchoCTF</a></li>
+<li><a href="https://neutronstar.org/goatselinux.html">GoatseLinux</a></li>
+<li><a href="https://www.hackthebox.com/">Hack The Box</a></li>
+<li><a href="https://academy.hackthebox.com/">Hack The Box Academy</a></li>
+<li><a href="https://www.hackthissite.org/">Hack This Site</a></li>
+<li><a href="https://www.hackertest.net/">HackerTest</a></li>
+<li><a href="https://gorilla.hacking-lab.com/">Hacking-Lab</a></li>
+<li><a href="https://hackropole.fr/en/">Hackropole</a></li>
+<li><a href="https://mysterytwister.org/">MysteryTwister C3</a></li>
+<li><a href="https://overthewire.org/wargames/">OverTheWire</a></li>
+<li><a href="https://sourceforge.net/projects/owaspbwa/">OWASP Broken Web Applications</a></li>
+<li><a href="https://pwn.college/">pwn.college</a></li>
+<li><a href="https://pwnable.kr/">Pwnable.kr</a></li>
+<li><a href="https://ringzer0ctf.com/">RingZer0 CTF</a></li>
+<li><a href="https://www.root-me.org/">Root Me</a></li>
+<li><a href="https://sg6-labs.blogspot.com/2007/12/secgame-1-sauron.html">SG6 SecGame</a></li>
+<li><a href="https://www.smashthestack.org/">Smash The Stack</a></li>
+<li><a href="https://tryhackme.com">TryHackMe</a></li>
+<li><a href="https://w3challs.com">W3Challs</a></li>
+<li><a href="https://www.wechall.net/">WeChall</a></li>
+</ul>
+</details>
+
+<details>
+<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 9 labs</summary>
+<ul>
+<li><a href="https://blueteamlabs.online/">Blue Team Labs Online</a></li>
+<li><a href="https://cyberdefenders.org/">CyberDefenders</a></li>
+<li><a href="https://dfirmadness.com/">DFIR Madness</a></li>
+<li><a href="https://ghamura.com/labs">Ghamura Labs</a></li>
+<li><a href="https://www.kc7cyber.com/">KC7 Cyber</a></li>
+<li><a href="https://letsdefend.io/">LetsDefend</a></li>
+<li><a href="https://www.malware-traffic-analysis.net/">Malware Traffic Analysis</a></li>
+<li><a href="https://github.com/stuxnet999/MemLabs">MemLabs</a></li>
+<li><a href="https://github.com/splunk/botsv3">Splunk Boss of the SOC (BOTS) v3</a></li>
+</ul>
+</details>
+
+<!-- CONTENTS:END -->
 
 ## Web Application Security
 

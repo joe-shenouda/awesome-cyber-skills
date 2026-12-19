@@ -45,7 +45,8 @@ A deliberately vulnerable lab is often finished on purpose: the goal is that it 
 
    The name comes first, then the URL, then a dash, then a single sentence that starts with a capital letter and ends with a period. Keep every entry on one line.
 3. Place the entry in its category and keep the existing alphabetical order.
-4. Open a pull request with a title in the form Add Project Name. Describe what the project is in one or two sentences and explain what you can practice on it.
+4. Run `python scripts/build_contents.py` so the Contents badges and counts match the list.
+5. Open a pull request with a title in the form Add Project Name. Describe what the project is in one or two sentences and explain what you can practice on it.
 
 ## What gets reviewed
 

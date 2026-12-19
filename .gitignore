@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated link-check report
+dead-links.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
