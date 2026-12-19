@@ -5,6 +5,7 @@ These resources support cybersecurity study but do not give you an environment i
 ## Courses and Training Platforms
 
 - [Cisco Networking Academy](https://www.netacad.com/career-paths/cybersecurity) - Free self-paced cybersecurity and networking courses from Cisco.
+- [CTI Academy](https://ctiacademy.io/learning-paths/cyber-threat-intelligence) - Free self-paced cyber threat intelligence course with case-based investigation missions and a certificate.
 - [Cybrary](https://www.cybrary.it/) - Commercial learning platform with a free tier of courses.
 - [Cyber Degrees](https://www.cyberdegrees.org/resources/free-online-courses/) - Directory of free online cybersecurity courses.
 - [Cyber Security Base](https://cybersecuritybase.mooc.fi/) - Free courses from the University of Helsinki made in collaboration with F-Secure.
