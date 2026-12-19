@@ -18,6 +18,7 @@ These resources support cybersecurity study but do not give you an environment i
 - [Professor Messer](https://www.professormesser.com/) - Free security training videos next to material for CompTIA, network and Microsoft certification tracks.
 - [Roppers Academy](https://www.hoppersroppers.org/training.html) - Free courses on computing and security fundamentals that train a beginner to crack a first capture the flag.
 - [SANS Cyber Aces](https://www.sans.org/cyberaces) - Selected courses from the SANS Institute curriculum that are available free online.
+- [CTI Academy](https://ctiacademy.io/learning-paths/cyber-threat-intelligence) - Free self-paced cyber threat intelligence course with case-based investigation missions and a certificate.
 
 ## Knowledge Bases and Reference Material
 
