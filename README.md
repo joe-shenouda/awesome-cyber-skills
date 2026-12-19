@@ -235,6 +235,7 @@
 - [Hacker101](https://www.hacker101.com/) - Free web security class from HackerOne with an always-on capture the flag to practise bug-bounty skills on.
 - [Hackxor](https://hackxor.net/) - Web application hacking game where levels progress from basic to realistic web vulnerabilities.
 - [Java Vulnerable Lab](https://github.com/CSPF-Founder/JavaVulnerableLab) - Vulnerable Java web application for practicing web application security.
+- [OWASP crAPI](https://github.com/OWASP/crAPI) - Deliberately vulnerable API for learning and testing API security.
 - [OWASP Juice Shop](https://owasp.org/projects/juice-shop) - Deliberately insecure modern web application built with Node.js, Express and Angular for practicing OWASP Top 10 vulnerabilities.
 - [OWASP Mutillidae II](https://owasp.org/projects/mutillidae-ii) - Free and open source deliberately vulnerable web application that provides a target for web security practice.
 - [OWASP WebGoat](https://github.com/WebGoat/WebGoat) - Deliberately insecure Java web application maintained by OWASP with guided lessons on common web vulnerabilities.
