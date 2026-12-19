@@ -47,7 +47,8 @@
 - [Java Vulnerable Lab](https://github.com/CSPF-Founder/JavaVulnerableLab) - Vulnerable Java web application for practicing web application security.
 - [OWASP Juice Shop](https://owasp.org/projects/juice-shop) - Deliberately insecure modern web application built with Node.js, Express and Angular for practicing OWASP Top 10 vulnerabilities.
 - [OWASP Mutillidae II](https://owasp.org/projects/mutillidae-ii) - Free and open source deliberately vulnerable web application that provides a target for web security practice.
-- [OWASP WebGoat](https://github.com/WebGoat/WebGoat) - Deliberately insecure Java web application maintained by OWASP with guided lessons on common web vulnerabilities.
+- [OWASP crAPI](https://github.com/OWASP/crAPI) - Deliberately vulnerable API for learning and testing API security.
+-   [OWASP WebGoat](https://github.com/WebGoat/WebGoat) - Deliberately insecure Java web application maintained by OWASP with guided lessons on common web vulnerabilities.
 - [Pentest-Ground](https://pentest-ground.com) - Playground of deliberately vulnerable web applications and network services.
 - [PentesterLab](https://pentesterlab.com/exercises/) - Hands-on exercises that take a SQL injection from the first request to a system shell.
 - [Peruggia](https://sourceforge.net/projects/peruggia/) - Safe and legal environment for learning common attacks on web applications, disguised as an image gallery.
