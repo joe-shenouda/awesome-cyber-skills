@@ -13,7 +13,7 @@
 ## Contents
 
 <!-- CONTENTS:START -->
-**10 domains · 130 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**10 domains · 132 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-32%20labs-2563eb?style=flat-square)](#web-application-security)
 - [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
@@ -24,7 +24,7 @@
 - [![Exploit Development and Reverse Engineering](https://img.shields.io/badge/7%20%C2%B7%20Exploit%20Development%20and%20Reverse%20Engineering-8%20labs-ea580c?style=flat-square)](#exploit-development-and-reverse-engineering)
 - [![Hardware and Firmware Security](https://img.shields.io/badge/8%20%C2%B7%20Hardware%20and%20Firmware%20Security-8%20labs-b45309?style=flat-square)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-25%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
-- [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-9%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
+- [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-11%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
 - [![Roadmap](https://img.shields.io/badge/Roadmap-next%20steps-57606a?style=flat-square)](#roadmap)
 - [![Contributors](https://img.shields.io/badge/Contributors-thanks-57606a?style=flat-square)](#contributors)
 
@@ -204,11 +204,13 @@
 </details>
 
 <details>
-<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 9 labs</summary>
+<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 11 labs</summary>
 <ul>
 <li><a href="https://blueteamlabs.online/">Blue Team Labs Online</a></li>
 <li><a href="https://cyberdefenders.org/">CyberDefenders</a></li>
+<li><a href="https://github.com/joe-shenouda/defenderskills">defenderskills</a></li>
 <li><a href="https://dfirmadness.com/">DFIR Madness</a></li>
+<li><a href="https://github.com/joe-shenouda/evtxlens">evtxlens</a></li>
 <li><a href="https://ghamura.com/labs">Ghamura Labs</a></li>
 <li><a href="https://www.kc7cyber.com/">KC7 Cyber</a></li>
 <li><a href="https://letsdefend.io/">LetsDefend</a></li>
@@ -372,7 +374,9 @@
 
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
+- [defenderskills](https://github.com/joe-shenouda/defenderskills) - Read-only blue-team and DFIR Agent Skills with an offline forensic CLI and MCP server for alert triage, phishing analysis, IOC defanging, log summaries and UTC timelines.
 - [DFIR Madness](https://dfirmadness.com/) - Free DFIR case images and hands-on lab exercises covering disk analysis, timeline analysis, memory and network forensics.
+- [evtxlens](https://github.com/joe-shenouda/evtxlens) - Native Rust Windows Event Log viewer and headless DFIR CLI with Sigma matching, IOC defanging, process-tree reconstruction and a read-only MCP server.
 - [Ghamura Labs](https://ghamura.com/labs) - Free browser-based Linux incident response labs on a simulated server, such as finding a crypto miner, tracing an SSH brute-force attack in auth.log and spotting SQL injection in web server logs.
 - [KC7 Cyber](https://www.kc7cyber.com/) - Free investigation game with realistic intrusion cases where players query logs and analyse evidence to solve the story.
 - [LetsDefend](https://letsdefend.io/) - Blue team training with MITRE ATT&CK-mapped courses and browser-based incident response challenges.
