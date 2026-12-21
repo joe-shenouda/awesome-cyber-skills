@@ -133,7 +133,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <details>
 <summary>🌐 <b>6. System and Network Security</b> — 11 labs</summary>
 <ul>
-<li><a href="https://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/">Damn Vulnerable Linux</a></li>
+<li><a href="http://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/">Damn Vulnerable Linux</a></li>
 <li><a href="https://github.com/secvulture/dvta">Damn Vulnerable Thick Client App</a></li>
 <li><a href="https://www.vulnhub.com/entry/seattle-v03,145/">Gracefully Vulnerable Virtual Machine</a></li>
 <li><a href="https://github.com/Fortiphyd/GRFICSv3">GRFICSv3</a></li>
@@ -311,7 +311,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 
 ## System and Network Security
 
-- [Damn Vulnerable Linux](https://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/) - Linux distribution deliberately filled with broken, misconfigured, outdated and exploitable software.
+- [Damn Vulnerable Linux](http://www.computersecuritystudent.com/SECURITY_TOOLS/DVL/lesson1/) - Linux distribution deliberately filled with broken, misconfigured, outdated and exploitable software.
 - [Damn Vulnerable Thick Client App](https://github.com/secvulture/dvta) - Vulnerable thick client application written in C# and .NET.
 - [Gracefully Vulnerable Virtual Machine](https://www.vulnhub.com/entry/seattle-v03,145/) - Pen testing scenario virtual machine that simulates a simple e-commerce site with a number of known web flaws.
 - [GRFICSv3](https://github.com/Fortiphyd/GRFICSv3) - Containerized OT and ICS cyber-physical security lab that simulates a chemical plant with industrial protocols, engineering tools and attacker infrastructure.
