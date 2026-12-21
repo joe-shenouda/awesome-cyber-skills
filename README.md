@@ -1,4 +1,4 @@
-# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE) [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/joe-shenouda/awesome-cyber-skills/badge)](https://securityscorecards.dev/viewer/?uri=github.com/joe-shenouda/awesome-cyber-skills)
+# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
 <a href="https://github.com/joe-shenouda/awesome-cyber-skills">
   <picture>
