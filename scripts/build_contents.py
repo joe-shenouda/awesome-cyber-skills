@@ -30,8 +30,8 @@ DENY_TOC = {"contributing", "footnotes", "related lists"}
 META_SECTIONS = {"roadmap": "next steps", "contributors": "thanks"}
 
 # Distinct color + emoji per content domain (by position in the list).
-COLORS = {1: "2563eb", 2: "7c3aed", 3: "0f766e", 4: "0ea5e9", 5: "db2777", 6: "059669", 7: "ea580c", 8: "b45309", 9: "b91c1c", 10: "4338ca"}
-EMOJI = {1: "🕸️", 2: "🔐", 3: "🪪", 4: "☁️", 5: "📱", 6: "🌐", 7: "⚙️", 8: "🔌", 9: "🚩", 10: "🛡️"}
+COLORS = {1: "2563eb", 2: "7c3aed", 3: "0f766e", 4: "0ea5e9", 5: "db2777", 6: "059669", 7: "ea580c", 8: "b45309", 9: "b91c1c", 10: "4338ca", 11: "9333ea"}
+EMOJI = {1: "🕸️", 2: "🔐", 3: "🪪", 4: "☁️", 5: "📱", 6: "🌐", 7: "⚙️", 8: "🔌", 9: "🚩", 10: "🛡️", 11: "🤖"}
 FALLBACK_COLORS = ["2563eb", "7c3aed", "0f766e", "0ea5e9", "db2777"]
 FALLBACK_EMOJI = "📌"
 META_COLOR = "57606a"

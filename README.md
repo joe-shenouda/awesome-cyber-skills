@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**10 domains · 132 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 140 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-32%20labs-2563eb?style=flat-square)](#web-application-security)
 - [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
@@ -28,6 +28,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![Hardware and Firmware Security](https://img.shields.io/badge/8%20%C2%B7%20Hardware%20and%20Firmware%20Security-8%20labs-b45309?style=flat-square)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-25%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
 - [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-11%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
+- [![AI, LLM and Agent Security](https://img.shields.io/badge/11%20%C2%B7%20AI%2C%20LLM%20and%20Agent%20Security-8%20labs-9333ea?style=flat-square)](#ai-llm-and-agent-security)
 - [![Roadmap](https://img.shields.io/badge/Roadmap-next%20steps-57606a?style=flat-square)](#roadmap)
 - [![Contributors](https://img.shields.io/badge/Contributors-thanks-57606a?style=flat-square)](#contributors)
 
@@ -223,6 +224,20 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </ul>
 </details>
 
+<details>
+<summary>🤖 <b>11. AI, LLM and Agent Security</b> — 8 labs</summary>
+<ul>
+<li><a href="https://github.com/joe-shenouda/agent-airlock">agent-airlock</a></li>
+<li><a href="https://crucible.dreadnode.io/">Crucible</a></li>
+<li><a href="https://github.com/WithSecureLabs/damn-vulnerable-llm-agent">Damn Vulnerable LLM Agent</a></li>
+<li><a href="https://gandalf.lakera.ai/">Gandalf</a></li>
+<li><a href="https://www.hackaprompt.com/">HackAPrompt</a></li>
+<li><a href="https://portswigger.net/web-security/llm-attacks">PortSwigger Web LLM Attacks</a></li>
+<li><a href="https://promptairlines.com/">PromptAirlines</a></li>
+<li><a href="https://tensortrust.ai/">TensorTrust</a></li>
+</ul>
+</details>
+
 <!-- CONTENTS:END -->
 
 ## Web Application Security
@@ -386,6 +401,17 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/) - Hands-on network forensic exercises built around packet captures and quizzes for practicing traffic analysis.
 - [MemLabs](https://github.com/stuxnet999/MemLabs) - Memory forensics capture-the-flag labs with memory dumps and progressive challenges solved with tools such as Volatility.
 - [Splunk Boss of the SOC (BOTS) v3](https://github.com/splunk/botsv3) - Realistic security dataset and capture-the-flag exercises for practicing SIEM threat hunting and incident investigation with Splunk.
+
+## AI, LLM and Agent Security
+
+- [agent-airlock](https://github.com/joe-shenouda/agent-airlock) - Local-first firewall, stdio MCP proxy and hidden-Git shadow snapshot sandbox for testing and hardening AI coding agent workflows.
+- [Crucible](https://crucible.dreadnode.io/) - Free AI and machine learning security platform offering hands-on adversarial challenges in prompt injection, model extraction and data poisoning.
+- [Damn Vulnerable LLM Agent](https://github.com/WithSecureLabs/damn-vulnerable-llm-agent) - Intentionally vulnerable LLM agent lab for practicing indirect prompt injection, tool abuse and data exfiltration.
+- [Gandalf](https://gandalf.lakera.ai/) - Progressive browser-based prompt-injection game where players extract hidden secrets across increasingly hardened LLM guardrails.
+- [HackAPrompt](https://www.hackaprompt.com/) - Interactive prompt-injection playground and competition platform with graded adversarial LLM challenges.
+- [PortSwigger Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - Free browser-based hands-on labs for exploiting LLM APIs, excessive agency, indirect prompt injection and insecure output handling.
+- [PromptAirlines](https://promptairlines.com/) - Interactive browser challenge by Wiz where players exploit an AI airline assistant via prompt injection and tool misuse.
+- [TensorTrust](https://tensortrust.ai/) - Interactive prompt-injection attack and defense game built by UC Berkeley researchers to practice hijacking and defending LLM system prompts.
 
 ## Contributing
 
