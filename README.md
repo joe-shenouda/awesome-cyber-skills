@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 141 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 142 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-32%20labs-2563eb?style=flat-square)](#web-application-security)
 - [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
@@ -26,7 +26,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![System and Network Security](https://img.shields.io/badge/6%20%C2%B7%20System%20and%20Network%20Security-11%20labs-059669?style=flat-square)](#system-and-network-security)
 - [![Exploit Development and Reverse Engineering](https://img.shields.io/badge/7%20%C2%B7%20Exploit%20Development%20and%20Reverse%20Engineering-8%20labs-ea580c?style=flat-square)](#exploit-development-and-reverse-engineering)
 - [![Hardware and Firmware Security](https://img.shields.io/badge/8%20%C2%B7%20Hardware%20and%20Firmware%20Security-8%20labs-b45309?style=flat-square)](#hardware-and-firmware-security)
-- [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-25%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
+- [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-26%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
 - [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-12%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
 - [![AI, LLM and Agent Security](https://img.shields.io/badge/11%20%C2%B7%20AI%2C%20LLM%20and%20Agent%20Security-8%20labs-9333ea?style=flat-square)](#ai-llm-and-agent-security)
 - [![Roadmap](https://img.shields.io/badge/Roadmap-next%20steps-57606a?style=flat-square)](#roadmap)
@@ -177,9 +177,10 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🚩 <b>9. Capture the Flag and Wargames</b> — 25 labs</summary>
+<summary>🚩 <b>9. Capture the Flag and Wargames</b> — 26 labs</summary>
 <ul>
 <li><a href="https://www.azcwr.org/">Arizona Cyber Warfare Range</a></li>
+<li><a href="https://github.com/dmar1313/break-the-grader">Break the Grader</a></li>
 <li><a href="https://cybertalents.com/">CyberTalents</a></li>
 <li><a href="https://picoctf.org/">CyLab Security Academy</a></li>
 <li><a href="https://defbox.io/">Defbox</a></li>
@@ -364,6 +365,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Capture the Flag and Wargames
 
 - [Arizona Cyber Warfare Range](https://www.azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
+- [Break the Grader](https://github.com/dmar1313/break-the-grader) - Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings.
 - [CyberTalents](https://cybertalents.com/) - Global platform where security talents can practice, compete and rank through free challenges and courses.
 - [CyLab Security Academy](https://picoctf.org/) - Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [Defbox](https://defbox.io/) - Platform that simulates real-life cyber threats in a safe environment.
