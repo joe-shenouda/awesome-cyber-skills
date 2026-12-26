@@ -1,6 +1,6 @@
 {
   "total_domains": 11,
-  "total_labs": 142,
+  "total_labs": 143,
   "domains": [
     {
       "domain": "Web Application Security",
@@ -40,7 +40,7 @@
     },
     {
       "domain": "Blue Team, Incident Response and Digital Forensics",
-      "count": 12
+      "count": 13
     },
     {
       "domain": "AI, LLM and Agent Security",
@@ -796,6 +796,12 @@
       "name": "CyberJobs.cc Skills Tests",
       "url": "https://cyberjobs.cc/cybersecurity-skills-test",
       "description": "Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.",
+      "domain": "Blue Team, Incident Response and Digital Forensics"
+    },
+    {
+      "name": "CyberWebEyeOS SYN Incident Response Exercise",
+      "url": "https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01",
+      "description": "Free browser simulation for reviewing TCP evidence, choosing a defence, comparing service health and exporting an incident report without an account.",
       "domain": "Blue Team, Incident Response and Digital Forensics"
     },
     {
