@@ -1,6 +1,6 @@
 # Awesome Cyber Skills
 
-> Curated index of 142 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
+> Curated index of 143 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
 > Source: https://github.com/joe-shenouda/awesome-cyber-skills
 
 ## Web Application Security (32)
@@ -143,10 +143,11 @@
 - [W3Challs](https://w3challs.com): Penetration testing platform that offers computer challenges grouped by security category.
 - [WeChall](https://www.wechall.net/): Challenges covering cryptography, cracking, steganography, programming, logic and mathematics.
 
-## Blue Team, Incident Response and Digital Forensics (12)
+## Blue Team, Incident Response and Digital Forensics (13)
 - [Blue Team Labs Online](https://blueteamlabs.online/): Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/): Cyber range investigations and learning paths for practicing SOC analysis.
 - [CyberJobs.cc Skills Tests](https://cyberjobs.cc/cybersecurity-skills-test): Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.
+- [CyberWebEyeOS SYN Incident Response Exercise](https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01): Free browser simulation for reviewing TCP evidence, choosing a defence, comparing service health and exporting an incident report without an account.
 - [defenderskills](https://github.com/joe-shenouda/defenderskills): Read-only blue-team and DFIR Agent Skills with an offline forensic CLI and MCP server for alert triage, phishing analysis, IOC defanging, log summaries and UTC timelines.
 - [DFIR Madness](https://dfirmadness.com/): Free DFIR case images and hands-on lab exercises covering disk analysis, timeline analysis, memory and network forensics.
 - [evtxlens](https://github.com/joe-shenouda/evtxlens): Native Rust Windows Event Log viewer and headless DFIR CLI with Sigma matching, IOC defanging, process-tree reconstruction and a read-only MCP server.
