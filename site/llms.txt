@@ -1,6 +1,6 @@
 # Awesome Cyber Skills
 
-> Curated index of 140 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
+> Curated index of 142 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
 > Source: https://github.com/joe-shenouda/awesome-cyber-skills
 
 ## Web Application Security (32)
@@ -115,8 +115,9 @@
 - [OWASP IoT Goat](https://github.com/OWASP/IoTGoat): Deliberately insecure IoT firmware that provides a hands-on target for embedded and firmware security testing.
 - [RHme Hardware CTF](https://github.com/Keysight/Rhme-2016): Low-level embedded hardware capture-the-flag challenges distributed as Arduino binaries for Arduino Nano and Uno boards.
 
-## Capture the Flag and Wargames (25)
+## Capture the Flag and Wargames (26)
 - [Arizona Cyber Warfare Range](https://www.azcwr.org/): Ranges for practicing computer network attack, computer network defense and digital forensics.
+- [Break the Grader](https://github.com/dmar1313/break-the-grader): Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings.
 - [CyberTalents](https://cybertalents.com/): Global platform where security talents can practice, compete and rank through free challenges and courses.
 - [CyLab Security Academy](https://picoctf.org/): Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [Defbox](https://defbox.io/): Platform that simulates real-life cyber threats in a safe environment.
@@ -142,9 +143,10 @@
 - [W3Challs](https://w3challs.com): Penetration testing platform that offers computer challenges grouped by security category.
 - [WeChall](https://www.wechall.net/): Challenges covering cryptography, cracking, steganography, programming, logic and mathematics.
 
-## Blue Team, Incident Response and Digital Forensics (11)
+## Blue Team, Incident Response and Digital Forensics (12)
 - [Blue Team Labs Online](https://blueteamlabs.online/): Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/): Cyber range investigations and learning paths for practicing SOC analysis.
+- [CyberJobs.cc Skills Tests](https://cyberjobs.cc/cybersecurity-skills-test): Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.
 - [defenderskills](https://github.com/joe-shenouda/defenderskills): Read-only blue-team and DFIR Agent Skills with an offline forensic CLI and MCP server for alert triage, phishing analysis, IOC defanging, log summaries and UTC timelines.
 - [DFIR Madness](https://dfirmadness.com/): Free DFIR case images and hands-on lab exercises covering disk analysis, timeline analysis, memory and network forensics.
 - [evtxlens](https://github.com/joe-shenouda/evtxlens): Native Rust Windows Event Log viewer and headless DFIR CLI with Sigma matching, IOC defanging, process-tree reconstruction and a read-only MCP server.

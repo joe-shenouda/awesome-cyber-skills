@@ -1,6 +1,6 @@
 {
   "total_domains": 11,
-  "total_labs": 140,
+  "total_labs": 142,
   "domains": [
     {
       "domain": "Web Application Security",
@@ -36,11 +36,11 @@
     },
     {
       "domain": "Capture the Flag and Wargames",
-      "count": 25
+      "count": 26
     },
     {
       "domain": "Blue Team, Incident Response and Digital Forensics",
-      "count": 11
+      "count": 12
     },
     {
       "domain": "AI, LLM and Agent Security",
@@ -631,6 +631,12 @@
       "domain": "Capture the Flag and Wargames"
     },
     {
+      "name": "Break the Grader",
+      "url": "https://github.com/dmar1313/break-the-grader",
+      "description": "Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings.",
+      "domain": "Capture the Flag and Wargames"
+    },
+    {
       "name": "CyberTalents",
       "url": "https://cybertalents.com/",
       "description": "Global platform where security talents can practice, compete and rank through free challenges and courses.",
@@ -784,6 +790,12 @@
       "name": "CyberDefenders",
       "url": "https://cyberdefenders.org/",
       "description": "Cyber range investigations and learning paths for practicing SOC analysis.",
+      "domain": "Blue Team, Incident Response and Digital Forensics"
+    },
+    {
+      "name": "CyberJobs.cc Skills Tests",
+      "url": "https://cyberjobs.cc/cybersecurity-skills-test",
+      "description": "Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.",
       "domain": "Blue Team, Incident Response and Digital Forensics"
     },
     {
