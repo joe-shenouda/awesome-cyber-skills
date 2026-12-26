@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 142 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 143 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-32%20labs-2563eb?style=flat-square)](#web-application-security)
 - [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
@@ -27,7 +27,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![Exploit Development and Reverse Engineering](https://img.shields.io/badge/7%20%C2%B7%20Exploit%20Development%20and%20Reverse%20Engineering-8%20labs-ea580c?style=flat-square)](#exploit-development-and-reverse-engineering)
 - [![Hardware and Firmware Security](https://img.shields.io/badge/8%20%C2%B7%20Hardware%20and%20Firmware%20Security-8%20labs-b45309?style=flat-square)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-26%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
-- [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-12%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
+- [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-13%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
 - [![AI, LLM and Agent Security](https://img.shields.io/badge/11%20%C2%B7%20AI%2C%20LLM%20and%20Agent%20Security-8%20labs-9333ea?style=flat-square)](#ai-llm-and-agent-security)
 - [![Roadmap](https://img.shields.io/badge/Roadmap-next%20steps-57606a?style=flat-square)](#roadmap)
 - [![Contributors](https://img.shields.io/badge/Contributors-thanks-57606a?style=flat-square)](#contributors)
@@ -209,11 +209,12 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 12 labs</summary>
+<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 13 labs</summary>
 <ul>
 <li><a href="https://blueteamlabs.online/">Blue Team Labs Online</a></li>
 <li><a href="https://cyberdefenders.org/">CyberDefenders</a></li>
 <li><a href="https://cyberjobs.cc/cybersecurity-skills-test">CyberJobs.cc Skills Tests</a></li>
+<li><a href="https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01">CyberWebEyeOS SYN Incident Response Exercise</a></li>
 <li><a href="https://github.com/joe-shenouda/defenderskills">defenderskills</a></li>
 <li><a href="https://dfirmadness.com/">DFIR Madness</a></li>
 <li><a href="https://github.com/joe-shenouda/evtxlens">evtxlens</a></li>
@@ -396,6 +397,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
 - [CyberJobs.cc Skills Tests](https://cyberjobs.cc/cybersecurity-skills-test) - Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.
+- [CyberWebEyeOS SYN Incident Response Exercise](https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01) - Free browser simulation for reviewing TCP evidence, choosing a defence, comparing service health and exporting an incident report without an account.
 - [defenderskills](https://github.com/joe-shenouda/defenderskills) - Read-only blue-team and DFIR Agent Skills with an offline forensic CLI and MCP server for alert triage, phishing analysis, IOC defanging, log summaries and UTC timelines.
 - [DFIR Madness](https://dfirmadness.com/) - Free DFIR case images and hands-on lab exercises covering disk analysis, timeline analysis, memory and network forensics.
 - [evtxlens](https://github.com/joe-shenouda/evtxlens) - Native Rust Windows Event Log viewer and headless DFIR CLI with Sigma matching, IOC defanging, process-tree reconstruction and a read-only MCP server.
