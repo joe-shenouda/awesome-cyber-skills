@@ -15,11 +15,11 @@ These resources support cybersecurity study but do not give you an environment i
 - [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/) - Free ethical hacking course that teaches the Metasploit framework.
 - [Modern Binary Exploitation](https://github.com/RPISEC/MBE) - Course materials for modern binary exploitation.
 - [National Institutes of Health](https://irtsectraining.nih.gov/publicUser) - Short courses on information security and privacy awareness.
+- [No Filter Cyber](https://nofiltercyber.com/training/briefing-room/security-plus/) - Free Security+ SY0-801 video lessons with free timed practice questions on the Range.
 - [OpenSecurityTraining](https://opensecuritytraining.info/Training.html) - Training material for computer security classes on any topic that runs at least a day.
 - [Professor Messer](https://www.professormesser.com/) - Free security training videos next to material for CompTIA, network and Microsoft certification tracks.
 - [Roppers Academy](https://www.hoppersroppers.org/training.html) - Free courses on computing and security fundamentals that train a beginner to crack a first capture the flag.
 - [SANS Cyber Aces](https://www.sans.org/cyberaces) - Selected courses from the SANS Institute curriculum that are available free online.
-- [No Filter Cyber](https://nofiltercyber.com/training/briefing-room/security-plus/) - Free Security+ SY0-801 video lessons with free timed practice questions on the Range.
 
 ## Knowledge Bases and Reference Material
 
