@@ -1,4 +1,4 @@
-# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
+# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml) [![License: CC0-1.0](https://joe-shenouda.github.io/awesome-cyber-skills/img/license-cc0.svg)](LICENSE)
 
 Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awesome-cyber-skills/).
 
@@ -18,19 +18,19 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <!-- CONTENTS:START -->
 **11 domains · 143 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
-- [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-32%20labs-2563eb?style=flat-square)](#web-application-security)
-- [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
-- [![Active Directory and Identity Security](https://img.shields.io/badge/3%20%C2%B7%20Active%20Directory%20and%20Identity%20Security-7%20labs-0f766e?style=flat-square)](#active-directory-and-identity-security)
-- [![Cloud and Infrastructure Security](https://img.shields.io/badge/4%20%C2%B7%20Cloud%20and%20Infrastructure%20Security-14%20labs-0ea5e9?style=flat-square)](#cloud-and-infrastructure-security)
-- [![Mobile Security](https://img.shields.io/badge/5%20%C2%B7%20Mobile%20Security-8%20labs-db2777?style=flat-square)](#mobile-security)
-- [![System and Network Security](https://img.shields.io/badge/6%20%C2%B7%20System%20and%20Network%20Security-11%20labs-059669?style=flat-square)](#system-and-network-security)
-- [![Exploit Development and Reverse Engineering](https://img.shields.io/badge/7%20%C2%B7%20Exploit%20Development%20and%20Reverse%20Engineering-8%20labs-ea580c?style=flat-square)](#exploit-development-and-reverse-engineering)
-- [![Hardware and Firmware Security](https://img.shields.io/badge/8%20%C2%B7%20Hardware%20and%20Firmware%20Security-8%20labs-b45309?style=flat-square)](#hardware-and-firmware-security)
-- [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-25%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
-- [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-13%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
-- [![AI, LLM and Agent Security](https://img.shields.io/badge/11%20%C2%B7%20AI%2C%20LLM%20and%20Agent%20Security-9%20labs-9333ea?style=flat-square)](#ai-llm-and-agent-security)
-- [![Roadmap](https://img.shields.io/badge/Roadmap-next%20steps-57606a?style=flat-square)](#roadmap)
-- [![Contributors](https://img.shields.io/badge/Contributors-thanks-57606a?style=flat-square)](#contributors)
+- [![Web Application Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-01-32.svg)](#web-application-security)
+- [![Cryptography](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-02-8.svg)](#cryptography)
+- [![Active Directory and Identity Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-03-7.svg)](#active-directory-and-identity-security)
+- [![Cloud and Infrastructure Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-04-14.svg)](#cloud-and-infrastructure-security)
+- [![Mobile Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-05-8.svg)](#mobile-security)
+- [![System and Network Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-06-11.svg)](#system-and-network-security)
+- [![Exploit Development and Reverse Engineering](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-07-8.svg)](#exploit-development-and-reverse-engineering)
+- [![Hardware and Firmware Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-08-8.svg)](#hardware-and-firmware-security)
+- [![Capture the Flag and Wargames](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-09-25.svg)](#capture-the-flag-and-wargames)
+- [![Blue Team, Incident Response and Digital Forensics](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-10-13.svg)](#blue-team-incident-response-and-digital-forensics)
+- [![AI, LLM and Agent Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-11-9.svg)](#ai-llm-and-agent-security)
+- [![Roadmap](https://joe-shenouda.github.io/awesome-cyber-skills/img/meta-roadmap.svg)](#roadmap)
+- [![Contributors](https://joe-shenouda.github.io/awesome-cyber-skills/img/meta-contributors.svg)](#contributors)
 
 <details>
 <summary>🕸️ <b>1. Web Application Security</b> — 32 labs</summary>
