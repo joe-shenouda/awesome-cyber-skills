@@ -36,7 +36,7 @@
     },
     {
       "domain": "Capture the Flag and Wargames",
-      "count": 26
+      "count": 25
     },
     {
       "domain": "Blue Team, Incident Response and Digital Forensics",
@@ -44,7 +44,7 @@
     },
     {
       "domain": "AI, LLM and Agent Security",
-      "count": 8
+      "count": 9
     }
   ],
   "labs": [
@@ -631,12 +631,6 @@
       "domain": "Capture the Flag and Wargames"
     },
     {
-      "name": "Break the Grader",
-      "url": "https://github.com/dmar1313/break-the-grader",
-      "description": "Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings.",
-      "domain": "Capture the Flag and Wargames"
-    },
-    {
       "name": "CyberTalents",
       "url": "https://cybertalents.com/",
       "description": "Global platform where security talents can practice, compete and rank through free challenges and courses.",
@@ -898,6 +892,12 @@
       "name": "PromptAirlines",
       "url": "https://promptairlines.com/",
       "description": "Interactive browser challenge by Wiz where players exploit an AI airline assistant via prompt injection and tool misuse.",
+      "domain": "AI, LLM and Agent Security"
+    },
+    {
+      "name": "SentinelGoat",
+      "url": "https://kagex.ai/products/sentinelgoat",
+      "description": "Free browser CTF where players talk 15 AI wardens into giving up their secrets, from direct prompt injection to RAG poisoning, MCP tool poisoning and multi-agent handoff.",
       "domain": "AI, LLM and Agent Security"
     },
     {
