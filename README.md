@@ -180,7 +180,6 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <summary>🚩 <b>9. Capture the Flag and Wargames</b> — 26 labs</summary>
 <ul>
 <li><a href="https://www.azcwr.org/">Arizona Cyber Warfare Range</a></li>
-<li><a href="https://github.com/dmar1313/break-the-grader">Break the Grader</a></li>
 <li><a href="https://cybertalents.com/">CyberTalents</a></li>
 <li><a href="https://picoctf.org/">CyLab Security Academy</a></li>
 <li><a href="https://defbox.io/">Defbox</a></li>
@@ -366,7 +365,6 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Capture the Flag and Wargames
 
 - [Arizona Cyber Warfare Range](https://www.azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
-- [Break the Grader](https://github.com/dmar1313/break-the-grader) - Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings.
 - [CyberTalents](https://cybertalents.com/) - Global platform where security talents can practice, compete and rank through free challenges and courses.
 - [CyLab Security Academy](https://picoctf.org/) - Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [Defbox](https://defbox.io/) - Platform that simulates real-life cyber threats in a safe environment.
