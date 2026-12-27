@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 143 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 144 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://img.shields.io/badge/1%20%C2%B7%20Web%20Application%20Security-32%20labs-2563eb?style=flat-square)](#web-application-security)
 - [![Cryptography](https://img.shields.io/badge/2%20%C2%B7%20Cryptography-8%20labs-7c3aed?style=flat-square)](#cryptography)
@@ -28,7 +28,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![Hardware and Firmware Security](https://img.shields.io/badge/8%20%C2%B7%20Hardware%20and%20Firmware%20Security-8%20labs-b45309?style=flat-square)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://img.shields.io/badge/9%20%C2%B7%20Capture%20the%20Flag%20and%20Wargames-26%20labs-b91c1c?style=flat-square)](#capture-the-flag-and-wargames)
 - [![Blue Team, Incident Response and Digital Forensics](https://img.shields.io/badge/10%20%C2%B7%20Blue%20Team%2C%20Incident%20Response%20and%20Digital%20Forensics-13%20labs-4338ca?style=flat-square)](#blue-team-incident-response-and-digital-forensics)
-- [![AI, LLM and Agent Security](https://img.shields.io/badge/11%20%C2%B7%20AI%2C%20LLM%20and%20Agent%20Security-8%20labs-9333ea?style=flat-square)](#ai-llm-and-agent-security)
+- [![AI, LLM and Agent Security](https://img.shields.io/badge/11%20%C2%B7%20AI%2C%20LLM%20and%20Agent%20Security-9%20labs-9333ea?style=flat-square)](#ai-llm-and-agent-security)
 - [![Roadmap](https://img.shields.io/badge/Roadmap-next%20steps-57606a?style=flat-square)](#roadmap)
 - [![Contributors](https://img.shields.io/badge/Contributors-thanks-57606a?style=flat-square)](#contributors)
 
@@ -228,7 +228,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🤖 <b>11. AI, LLM and Agent Security</b> — 8 labs</summary>
+<summary>🤖 <b>11. AI, LLM and Agent Security</b> — 9 labs</summary>
 <ul>
 <li><a href="https://github.com/joe-shenouda/agent-airlock">agent-airlock</a></li>
 <li><a href="https://crucible.dreadnode.io/">Crucible</a></li>
@@ -237,6 +237,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <li><a href="https://www.hackaprompt.com/">HackAPrompt</a></li>
 <li><a href="https://portswigger.net/web-security/llm-attacks">PortSwigger Web LLM Attacks</a></li>
 <li><a href="https://promptairlines.com/">PromptAirlines</a></li>
+<li><a href="https://kagex.ai/products/sentinelgoat">SentinelGoat</a></li>
 <li><a href="https://tensortrust.ai/">TensorTrust</a></li>
 </ul>
 </details>
@@ -417,6 +418,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [HackAPrompt](https://www.hackaprompt.com/) - Interactive prompt-injection playground and competition platform with graded adversarial LLM challenges.
 - [PortSwigger Web LLM Attacks](https://portswigger.net/web-security/llm-attacks) - Free browser-based hands-on labs for exploiting LLM APIs, excessive agency, indirect prompt injection and insecure output handling.
 - [PromptAirlines](https://promptairlines.com/) - Interactive browser challenge by Wiz where players exploit an AI airline assistant via prompt injection and tool misuse.
+- [SentinelGoat](https://kagex.ai/products/sentinelgoat) - Free browser CTF where players talk 15 AI wardens into giving up their secrets, from direct prompt injection to RAG poisoning, MCP tool poisoning and multi-agent handoff.
 - [TensorTrust](https://tensortrust.ai/) - Interactive prompt-injection attack and defense game built by UC Berkeley researchers to practice hijacking and defending LLM system prompts.
 
 ## Contributing
