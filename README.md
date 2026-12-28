@@ -1,4 +1,4 @@
-# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml) [![License: CC0-1.0](https://joe-shenouda.github.io/awesome-cyber-skills/img/license-cc0.svg)](LICENSE)
+# Awesome Cyber Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/joe-shenouda/awesome-cyber-skills/actions/workflows/main.yml) [![License: CC0-1.0](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/license-cc0.svg)](LICENSE)
 
 Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awesome-cyber-skills/).
 
@@ -18,18 +18,18 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <!-- CONTENTS:START -->
 **11 domains · 143 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
-- [![Web Application Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-01-32.svg)](#web-application-security)
-- [![Cryptography](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-02-8.svg)](#cryptography)
-- [![Active Directory and Identity Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-03-7.svg)](#active-directory-and-identity-security)
-- [![Cloud and Infrastructure Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-04-14.svg)](#cloud-and-infrastructure-security)
-- [![Mobile Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-05-8.svg)](#mobile-security)
-- [![System and Network Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-06-11.svg)](#system-and-network-security)
-- [![Exploit Development and Reverse Engineering](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-07-8.svg)](#exploit-development-and-reverse-engineering)
-- [![Hardware and Firmware Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-08-8.svg)](#hardware-and-firmware-security)
-- [![Capture the Flag and Wargames](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-09-25.svg)](#capture-the-flag-and-wargames)
-- [![Blue Team, Incident Response and Digital Forensics](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-10-13.svg)](#blue-team-incident-response-and-digital-forensics)
-- [![AI, LLM and Agent Security](https://joe-shenouda.github.io/awesome-cyber-skills/img/domain-11-9.svg)](#ai-llm-and-agent-security)
-- [![Contributors](https://joe-shenouda.github.io/awesome-cyber-skills/img/meta-contributors.svg)](#contributors)
+- [![Web Application Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-01-32.svg)](#web-application-security)
+- [![Cryptography](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-02-8.svg)](#cryptography)
+- [![Active Directory and Identity Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-03-7.svg)](#active-directory-and-identity-security)
+- [![Cloud and Infrastructure Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-04-14.svg)](#cloud-and-infrastructure-security)
+- [![Mobile Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-05-8.svg)](#mobile-security)
+- [![System and Network Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-06-11.svg)](#system-and-network-security)
+- [![Exploit Development and Reverse Engineering](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-07-8.svg)](#exploit-development-and-reverse-engineering)
+- [![Hardware and Firmware Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-08-8.svg)](#hardware-and-firmware-security)
+- [![Capture the Flag and Wargames](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-09-25.svg)](#capture-the-flag-and-wargames)
+- [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-13.svg)](#blue-team-incident-response-and-digital-forensics)
+- [![AI, LLM and Agent Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-11-9.svg)](#ai-llm-and-agent-security)
+- [![Contributors](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/meta-contributors.svg)](#contributors)
 
 <details>
 <summary>🕸️ <b>1. Web Application Security</b> — 32 labs</summary>
