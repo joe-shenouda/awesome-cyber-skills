@@ -407,6 +407,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/) - Hands-on network forensic exercises built around packet captures and quizzes for practicing traffic analysis.
 - [MemLabs](https://github.com/stuxnet999/MemLabs) - Memory forensics capture-the-flag labs with memory dumps and progressive challenges solved with tools such as Volatility.
 - [Splunk Boss of the SOC (BOTS) v3](https://github.com/splunk/botsv3) - Realistic security dataset and capture-the-flag exercises for practicing SIEM threat hunting and incident investigation with Splunk.
+- [SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Hands-on blue-team labs for students and SOC analysts: mini-SOC, phishing and IOC analysis, and KEV threat-hunting packs (87 hunt packs tracking 268 CVEs against the CISA KEV catalog), all with synthetic training data.
 
 ## AI, LLM and Agent Security
 
