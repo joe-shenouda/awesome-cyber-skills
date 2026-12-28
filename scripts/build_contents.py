@@ -15,8 +15,8 @@ text as the image alt text. The per-domain previews use <details> with raw
 HTML <ul> lists so they are not counted as extra ToC lists.
 
 Colors come from flat-square SVG badges generated here and committed under
-site/img/ (served from GitHub Pages at
-https://joe-shenouda.github.io/awesome-cyber-skills/img/). Self-hosting keeps
+site/img/ (served from shenouda.nl at
+https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/). Self-hosting keeps
 the README independent of shields.io, which intermittently times out and
 leaves badges broken.
 """
@@ -28,7 +28,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
 IMG_DIR = os.path.join(ROOT, "site", "img")
-BADGE_BASE = "https://joe-shenouda.github.io/awesome-cyber-skills/img/"
+BADGE_BASE = "https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/"
 START = "<!-- CONTENTS:START -->"
 END = "<!-- CONTENTS:END -->"
 
