@@ -13,6 +13,7 @@ These resources support cybersecurity study but do not give you an environment i
 - [Information Assurance Support Environment](https://public.cyber.mil/cyber-training/training-catalog/?_training_types=3-training-student-self-paced) - Self-paced cybersecurity training for military and government personnel.
 - [Malware Analysis](https://github.com/RPISEC/Malware) - Course materials for malware analysis.
 - [Metasploit Unleashed](https://www.offsec.com/metasploit-unleashed/) - Free ethical hacking course that teaches the Metasploit framework.
+- [MockExamKit](https://mockexamkit.com/security-plus-pbq-practice) - Free zero-login CompTIA Security+ (SY0-801) practice workbench with 65+ blueprint-weighted questions, 5 interactive browser PBQ labs, port/acronym drills, and a printable cheat sheet.
 - [Modern Binary Exploitation](https://github.com/RPISEC/MBE) - Course materials for modern binary exploitation.
 - [National Institutes of Health](https://irtsectraining.nih.gov/publicUser) - Short courses on information security and privacy awareness.
 - [No Filter Cyber](https://nofiltercyber.com/training/briefing-room/security-plus/) - Free Security+ SY0-801 video lessons with free timed practice questions on the Range.
