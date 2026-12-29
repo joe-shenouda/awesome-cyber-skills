@@ -1,6 +1,6 @@
 # Awesome Cyber Skills
 
-> Curated index of 143 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
+> Curated index of 145 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
 > Source: https://github.com/joe-shenouda/awesome-cyber-skills
 
 ## Web Application Security (32)
@@ -115,8 +115,9 @@
 - [OWASP IoT Goat](https://github.com/OWASP/IoTGoat): Deliberately insecure IoT firmware that provides a hands-on target for embedded and firmware security testing.
 - [RHme Hardware CTF](https://github.com/Keysight/Rhme-2016): Low-level embedded hardware capture-the-flag challenges distributed as Arduino binaries for Arduino Nano and Uno boards.
 
-## Capture the Flag and Wargames (25)
+## Capture the Flag and Wargames (26)
 - [Arizona Cyber Warfare Range](https://www.azcwr.org/): Ranges for practicing computer network attack, computer network defense and digital forensics.
+- [Codelivly](https://codelivly.com/practice): Free guided web security labs on private machines, incident response simulations and capture the flag challenges, with an account required to start them.
 - [CyberTalents](https://cybertalents.com/): Global platform where security talents can practice, compete and rank through free challenges and courses.
 - [CyLab Security Academy](https://picoctf.org/): Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [Defbox](https://defbox.io/): Platform that simulates real-life cyber threats in a safe environment.
@@ -142,7 +143,7 @@
 - [W3Challs](https://w3challs.com): Penetration testing platform that offers computer challenges grouped by security category.
 - [WeChall](https://www.wechall.net/): Challenges covering cryptography, cracking, steganography, programming, logic and mathematics.
 
-## Blue Team, Incident Response and Digital Forensics (13)
+## Blue Team, Incident Response and Digital Forensics (14)
 - [Blue Team Labs Online](https://blueteamlabs.online/): Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
 - [CyberDefenders](https://cyberdefenders.org/): Cyber range investigations and learning paths for practicing SOC analysis.
 - [CyberJobs.cc Skills Tests](https://cyberjobs.cc/cybersecurity-skills-test): Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.
@@ -155,6 +156,7 @@
 - [LetsDefend](https://letsdefend.io/): Blue team training with MITRE ATT&CK-mapped courses and browser-based incident response challenges.
 - [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/): Hands-on network forensic exercises built around packet captures and quizzes for practicing traffic analysis.
 - [MemLabs](https://github.com/stuxnet999/MemLabs): Memory forensics capture-the-flag labs with memory dumps and progressive challenges solved with tools such as Volatility.
+- [SOC Home Lab](https://github.com/szzxli/soc-home-lab): Hands-on blue-team labs for students and SOC analysts: mini-SOC, phishing and IOC analysis, and KEV threat-hunting packs (87 hunt packs tracking 268 CVEs against the CISA KEV catalog), all with synthetic training data.
 - [Splunk Boss of the SOC (BOTS) v3](https://github.com/splunk/botsv3): Realistic security dataset and capture-the-flag exercises for practicing SIEM threat hunting and incident investigation with Splunk.
 
 ## AI, LLM and Agent Security (9)

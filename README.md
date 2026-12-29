@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 144 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 145 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-01-32.svg)](#web-application-security)
 - [![Cryptography](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-02-8.svg)](#cryptography)
@@ -27,7 +27,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![Exploit Development and Reverse Engineering](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-07-8.svg)](#exploit-development-and-reverse-engineering)
 - [![Hardware and Firmware Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-08-8.svg)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-09-26.svg)](#capture-the-flag-and-wargames)
-- [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-13.svg)](#blue-team-incident-response-and-digital-forensics)
+- [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-14.svg)](#blue-team-incident-response-and-digital-forensics)
 - [![AI, LLM and Agent Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-11-9.svg)](#ai-llm-and-agent-security)
 - [![Contributors](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/meta-contributors.svg)](#contributors)
 
@@ -208,7 +208,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 13 labs</summary>
+<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 14 labs</summary>
 <ul>
 <li><a href="https://blueteamlabs.online/">Blue Team Labs Online</a></li>
 <li><a href="https://cyberdefenders.org/">CyberDefenders</a></li>
@@ -222,6 +222,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <li><a href="https://letsdefend.io/">LetsDefend</a></li>
 <li><a href="https://www.malware-traffic-analysis.net/">Malware Traffic Analysis</a></li>
 <li><a href="https://github.com/stuxnet999/MemLabs">MemLabs</a></li>
+<li><a href="https://github.com/szzxli/soc-home-lab">SOC Home Lab</a></li>
 <li><a href="https://github.com/splunk/botsv3">Splunk Boss of the SOC (BOTS) v3</a></li>
 </ul>
 </details>
@@ -406,8 +407,8 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [LetsDefend](https://letsdefend.io/) - Blue team training with MITRE ATT&CK-mapped courses and browser-based incident response challenges.
 - [Malware Traffic Analysis](https://www.malware-traffic-analysis.net/) - Hands-on network forensic exercises built around packet captures and quizzes for practicing traffic analysis.
 - [MemLabs](https://github.com/stuxnet999/MemLabs) - Memory forensics capture-the-flag labs with memory dumps and progressive challenges solved with tools such as Volatility.
-- [Splunk Boss of the SOC (BOTS) v3](https://github.com/splunk/botsv3) - Realistic security dataset and capture-the-flag exercises for practicing SIEM threat hunting and incident investigation with Splunk.
 - [SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Hands-on blue-team labs for students and SOC analysts: mini-SOC, phishing and IOC analysis, and KEV threat-hunting packs (87 hunt packs tracking 268 CVEs against the CISA KEV catalog), all with synthetic training data.
+- [Splunk Boss of the SOC (BOTS) v3](https://github.com/splunk/botsv3) - Realistic security dataset and capture-the-flag exercises for practicing SIEM threat hunting and incident investigation with Splunk.
 
 ## AI, LLM and Agent Security
 
