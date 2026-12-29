@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 143 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 144 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-01-32.svg)](#web-application-security)
 - [![Cryptography](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-02-8.svg)](#cryptography)
@@ -26,7 +26,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![System and Network Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-06-11.svg)](#system-and-network-security)
 - [![Exploit Development and Reverse Engineering](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-07-8.svg)](#exploit-development-and-reverse-engineering)
 - [![Hardware and Firmware Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-08-8.svg)](#hardware-and-firmware-security)
-- [![Capture the Flag and Wargames](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-09-25.svg)](#capture-the-flag-and-wargames)
+- [![Capture the Flag and Wargames](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-09-26.svg)](#capture-the-flag-and-wargames)
 - [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-13.svg)](#blue-team-incident-response-and-digital-forensics)
 - [![AI, LLM and Agent Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-11-9.svg)](#ai-llm-and-agent-security)
 - [![Contributors](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/meta-contributors.svg)](#contributors)
@@ -176,9 +176,10 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🚩 <b>9. Capture the Flag and Wargames</b> — 25 labs</summary>
+<summary>🚩 <b>9. Capture the Flag and Wargames</b> — 26 labs</summary>
 <ul>
 <li><a href="https://www.azcwr.org/">Arizona Cyber Warfare Range</a></li>
+<li><a href="https://codelivly.com/practice">Codelivly</a></li>
 <li><a href="https://cybertalents.com/">CyberTalents</a></li>
 <li><a href="https://picoctf.org/">CyLab Security Academy</a></li>
 <li><a href="https://defbox.io/">Defbox</a></li>
@@ -365,6 +366,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Capture the Flag and Wargames
 
 - [Arizona Cyber Warfare Range](https://www.azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
+- [Codelivly](https://codelivly.com/practice) - Free guided web security labs on private machines, incident response simulations and capture the flag challenges, with an account required to start them.
 - [CyberTalents](https://cybertalents.com/) - Global platform where security talents can practice, compete and rank through free challenges and courses.
 - [CyLab Security Academy](https://picoctf.org/) - Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [Defbox](https://defbox.io/) - Platform that simulates real-life cyber threats in a safe environment.
