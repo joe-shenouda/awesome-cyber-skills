@@ -181,7 +181,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <li><a href="https://www.azcwr.org/">Arizona Cyber Warfare Range</a></li>
 <li><a href="https://codelivly.com/practice">Codelivly</a></li>
 <li><a href="https://cybertalents.com/">CyberTalents</a></li>
-<li><a href="https://picoctf.org/">CyLab Security Academy</a></li>
+<li><a href="https://cylabacademy.org/">CyLab Security Academy</a></li>
 <li><a href="https://defbox.io/">Defbox</a></li>
 <li><a href="https://defendtheweb.net/">Defend the Web</a></li>
 <li><a href="https://echoctf.com/">EchoCTF</a></li>
@@ -369,7 +369,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [Arizona Cyber Warfare Range](https://www.azcwr.org/) - Ranges for practicing computer network attack, computer network defense and digital forensics.
 - [Codelivly](https://codelivly.com/practice) - Free guided web security labs on private machines, incident response simulations and capture the flag challenges, with an account required to start them.
 - [CyberTalents](https://cybertalents.com/) - Global platform where security talents can practice, compete and rank through free challenges and courses.
-- [CyLab Security Academy](https://picoctf.org/) - Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
+- [CyLab Security Academy](https://cylabacademy.org/) - Capture the flag game for middle and high school students with challenges built around a storyline, formerly known as picoCTF.
 - [Defbox](https://defbox.io/) - Platform that simulates real-life cyber threats in a safe environment.
 - [Defend the Web](https://defendtheweb.net/) - Hacking challenges covering many aspects of security across more than 50 levels, formerly known as HackThis.
 - [EchoCTF](https://echoctf.com/) - Cyber range that runs capture the flag challenges on real IT infrastructure.
