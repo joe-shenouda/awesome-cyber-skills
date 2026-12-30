@@ -1,6 +1,6 @@
 # Awesome Cyber Skills
 
-> Curated index of 145 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
+> Curated index of 146 hands-on cybersecurity labs, vulnerable apps, and cyber ranges across 11 domains.
 > Source: https://github.com/joe-shenouda/awesome-cyber-skills
 
 ## Web Application Security (32)
@@ -105,13 +105,14 @@
 - [Reversing.kr](https://reversing.kr): Challenges that test cracking and reverse engineering skills.
 - [ROP Emporium](https://ropemporium.com/): Progressive challenges that teach return-oriented programming on 32-bit and 64-bit binaries.
 
-## Hardware and Firmware Security (8)
+## Hardware and Firmware Security (9)
 - [BLE CTF](https://github.com/hackgnar/ble_ctf): Open-source Bluetooth Low Energy capture-the-flag firmware for ESP32 boards that teaches GATT server discovery, characteristic enumeration and BLE client interaction.
 - [Damn Vulnerable ICS Firmware](https://github.com/TartarusLabs/damn-vulnerable-ics-firmware): Self-contained static firmware reverse engineering challenges built around three deliberately vulnerable ICS and OT device images.
 - [Emproof Firmware Reverse Engineering Workshop](https://github.com/emproof-com/workshop_firmware_reverse_engineering): Self-study firmware reverse engineering workshop with slides, a Docker lab environment and practical tasks covering ELF analysis, embedded Linux firmware unpacking, bare-metal analysis and obfuscation.
 - [Espilon Learn](https://learn.espilon.net/learn): Free hardware, IoT and OT security training platform with lessons, standalone challenges and hands-on labs covering UART, SPI, I2C, JTAG, firmware reversing, ESP32 and ICS protocols.
 - [HackSys Extreme Vulnerable Driver](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver): Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.
 - [Microcorruption CTF](https://microcorruption.com/login): Hardware challenge where a debugger and a device are used to find the input that unlocks the device.
+- [OnlySecurity Challenges](https://onlysecurity.com/challenges/): Free downloadable challenges for practising RFID, sub-GHz radio, hardware interface, lock and industrial network analysis offline, with a free account required to download the files.
 - [OWASP IoT Goat](https://github.com/OWASP/IoTGoat): Deliberately insecure IoT firmware that provides a hands-on target for embedded and firmware security testing.
 - [RHme Hardware CTF](https://github.com/Keysight/Rhme-2016): Low-level embedded hardware capture-the-flag challenges distributed as Arduino binaries for Arduino Nano and Uno boards.
 

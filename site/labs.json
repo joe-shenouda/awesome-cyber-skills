@@ -1,6 +1,6 @@
 {
   "total_domains": 11,
-  "total_labs": 145,
+  "total_labs": 146,
   "domains": [
     {
       "domain": "Web Application Security",
@@ -32,7 +32,7 @@
     },
     {
       "domain": "Hardware and Firmware Security",
-      "count": 8
+      "count": 9
     },
     {
       "domain": "Capture the Flag and Wargames",
@@ -610,6 +610,12 @@
       "name": "Microcorruption CTF",
       "url": "https://microcorruption.com/login",
       "description": "Hardware challenge where a debugger and a device are used to find the input that unlocks the device.",
+      "domain": "Hardware and Firmware Security"
+    },
+    {
+      "name": "OnlySecurity Challenges",
+      "url": "https://onlysecurity.com/challenges/",
+      "description": "Free downloadable challenges for practising RFID, sub-GHz radio, hardware interface, lock and industrial network analysis offline, with a free account required to download the files.",
       "domain": "Hardware and Firmware Security"
     },
     {
