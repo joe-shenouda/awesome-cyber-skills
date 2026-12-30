@@ -63,6 +63,14 @@ HTML_TEMPLATE = """<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DYDFW7EL6L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DYDFW7EL6L');
+  </script>
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Awesome Cyber Skills — Interactive Lab Finder</title>
   <meta name="description" content="Searchable directory of hands-on cybersecurity labs, vulnerable apps, and cyber ranges.">
