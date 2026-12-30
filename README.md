@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 145 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 146 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-01-32.svg)](#web-application-security)
 - [![Cryptography](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-02-8.svg)](#cryptography)
@@ -25,7 +25,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![Mobile Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-05-8.svg)](#mobile-security)
 - [![System and Network Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-06-11.svg)](#system-and-network-security)
 - [![Exploit Development and Reverse Engineering](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-07-8.svg)](#exploit-development-and-reverse-engineering)
-- [![Hardware and Firmware Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-08-8.svg)](#hardware-and-firmware-security)
+- [![Hardware and Firmware Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-08-9.svg)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-09-26.svg)](#capture-the-flag-and-wargames)
 - [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-14.svg)](#blue-team-incident-response-and-digital-forensics)
 - [![AI, LLM and Agent Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-11-9.svg)](#ai-llm-and-agent-security)
@@ -162,7 +162,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🔌 <b>8. Hardware and Firmware Security</b> — 8 labs</summary>
+<summary>🔌 <b>8. Hardware and Firmware Security</b> — 9 labs</summary>
 <ul>
 <li><a href="https://github.com/hackgnar/ble_ctf">BLE CTF</a></li>
 <li><a href="https://github.com/TartarusLabs/damn-vulnerable-ics-firmware">Damn Vulnerable ICS Firmware</a></li>
@@ -170,6 +170,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 <li><a href="https://learn.espilon.net/learn">Espilon Learn</a></li>
 <li><a href="https://github.com/hacksysteam/HackSysExtremeVulnerableDriver">HackSys Extreme Vulnerable Driver</a></li>
 <li><a href="https://microcorruption.com/login">Microcorruption CTF</a></li>
+<li><a href="https://onlysecurity.com/challenges/">OnlySecurity Challenges</a></li>
 <li><a href="https://github.com/OWASP/IoTGoat">OWASP IoT Goat</a></li>
 <li><a href="https://github.com/Keysight/Rhme-2016">RHme Hardware CTF</a></li>
 </ul>
@@ -361,6 +362,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [Espilon Learn](https://learn.espilon.net/learn) - Free hardware, IoT and OT security training platform with lessons, standalone challenges and hands-on labs covering UART, SPI, I2C, JTAG, firmware reversing, ESP32 and ICS protocols.
 - [HackSys Extreme Vulnerable Driver](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) - Intentionally vulnerable Windows and Linux drivers for practicing exploitation at kernel level.
 - [Microcorruption CTF](https://microcorruption.com/login) - Hardware challenge where a debugger and a device are used to find the input that unlocks the device.
+- [OnlySecurity Challenges](https://onlysecurity.com/challenges/) - Free downloadable challenges for practising RFID, sub-GHz radio, hardware interface, lock and industrial network analysis offline, with a free account required to download the files.
 - [OWASP IoT Goat](https://github.com/OWASP/IoTGoat) - Deliberately insecure IoT firmware that provides a hands-on target for embedded and firmware security testing.
 - [RHme Hardware CTF](https://github.com/Keysight/Rhme-2016) - Low-level embedded hardware capture-the-flag challenges distributed as Arduino binaries for Arduino Nano and Uno boards.
 
