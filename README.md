@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 146 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 147 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-01-32.svg)](#web-application-security)
 - [![Cryptography](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-02-8.svg)](#cryptography)
@@ -28,7 +28,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![Hardware and Firmware Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-08-9.svg)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-09-26.svg)](#capture-the-flag-and-wargames)
 - [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-14.svg)](#blue-team-incident-response-and-digital-forensics)
-- [![AI, LLM and Agent Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-11-9.svg)](#ai-llm-and-agent-security)
+- [![AI, LLM and Agent Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-11-10.svg)](#ai-llm-and-agent-security)
 - [![Contributors](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/meta-contributors.svg)](#contributors)
 
 <details>
@@ -229,9 +229,10 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🤖 <b>11. AI, LLM and Agent Security</b> — 9 labs</summary>
+<summary>🤖 <b>11. AI, LLM and Agent Security</b> — 10 labs</summary>
 <ul>
 <li><a href="https://github.com/joe-shenouda/agent-airlock">agent-airlock</a></li>
+<li><a href="https://atavacron.com/canary/">Atavacron Labs Prompt-Injection Test Page</a></li>
 <li><a href="https://crucible.dreadnode.io/">Crucible</a></li>
 <li><a href="https://github.com/WithSecureLabs/damn-vulnerable-llm-agent">Damn Vulnerable LLM Agent</a></li>
 <li><a href="https://gandalf.lakera.ai/">Gandalf</a></li>
@@ -415,6 +416,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## AI, LLM and Agent Security
 
 - [agent-airlock](https://github.com/joe-shenouda/agent-airlock) - Local-first firewall, stdio MCP proxy and hidden-Git shadow snapshot sandbox for testing and hardening AI coding agent workflows.
+- [Atavacron Labs Prompt-Injection Test Page](https://atavacron.com/canary/) - Browser exercise in indirect prompt injection: a labeled test page hides four harmless instructions, and you check whether your own AI browser or summarizer repeats their marker phrases.
 - [Crucible](https://crucible.dreadnode.io/) - Free AI and machine learning security platform offering hands-on adversarial challenges in prompt injection, model extraction and data poisoning.
 - [Damn Vulnerable LLM Agent](https://github.com/WithSecureLabs/damn-vulnerable-llm-agent) - Intentionally vulnerable LLM agent lab for practicing indirect prompt injection, tool abuse and data exfiltration.
 - [Gandalf](https://gandalf.lakera.ai/) - Progressive browser-based prompt-injection game where players extract hidden secrets across increasingly hardened LLM guardrails.
