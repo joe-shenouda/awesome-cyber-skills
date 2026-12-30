@@ -1,6 +1,6 @@
 {
   "total_domains": 11,
-  "total_labs": 146,
+  "total_labs": 147,
   "domains": [
     {
       "domain": "Web Application Security",
@@ -44,7 +44,7 @@
     },
     {
       "domain": "AI, LLM and Agent Security",
-      "count": 9
+      "count": 10
     }
   ],
   "labs": [
@@ -874,6 +874,12 @@
       "name": "agent-airlock",
       "url": "https://github.com/joe-shenouda/agent-airlock",
       "description": "Local-first firewall, stdio MCP proxy and hidden-Git shadow snapshot sandbox for testing and hardening AI coding agent workflows.",
+      "domain": "AI, LLM and Agent Security"
+    },
+    {
+      "name": "Atavacron Labs Prompt-Injection Test Page",
+      "url": "https://atavacron.com/canary/",
+      "description": "Browser exercise in indirect prompt injection: a labeled test page hides four harmless instructions, and you check whether your own AI browser or summarizer repeats their marker phrases.",
       "domain": "AI, LLM and Agent Security"
     },
     {
