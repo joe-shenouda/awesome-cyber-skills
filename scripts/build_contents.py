@@ -29,6 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 README = os.path.join(ROOT, "README.md")
 IMG_DIR = os.path.join(ROOT, "site", "img")
 BADGE_BASE = "https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/"
+BADGE_VERSION = "20261231"
 START = "<!-- CONTENTS:START -->"
 END = "<!-- CONTENTS:END -->"
 
@@ -82,7 +83,7 @@ def domain_badge_key(num, count):
 
 
 def domain_badge_src(num, count):
-    return BADGE_BASE + domain_badge_key(num, count)
+    return BADGE_BASE + domain_badge_key(num, count) + "?v=" + BADGE_VERSION
 
 
 def meta_badge_key(slug):
@@ -90,7 +91,7 @@ def meta_badge_key(slug):
 
 
 def meta_badge_src(slug):
-    return BADGE_BASE + meta_badge_key(slug)
+    return BADGE_BASE + meta_badge_key(slug) + "?v=" + BADGE_VERSION
 
 
 def badge_svg(label, message, color, style="flat-square"):
