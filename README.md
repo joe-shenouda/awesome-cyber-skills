@@ -399,6 +399,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Blue Team, Incident Response and Digital Forensics
 
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
+- [Cyber-Defense-Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills) - Blue-team MCP environment where your AI client practices defensive exercises: CVE triage enriched with CISA KEV and FIRST EPSS, hash-only file analysis and offline investigation of Nmap, Suricata and Zeek evidence against digital-twin labs, with no exploit or write executor.
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
 - [CyberJobs.cc Skills Tests](https://cyberjobs.cc/cybersecurity-skills-test) - Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.
 - [CyberWebEyeOS SYN Incident Response Exercise](https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01) - Free browser simulation for reviewing TCP evidence, choosing a defence, comparing service health and exporting an incident report without an account.
