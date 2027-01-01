@@ -16,7 +16,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Contents
 
 <!-- CONTENTS:START -->
-**11 domains · 147 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
+**11 domains · 148 labs.** Click a colored badge to jump to a section, or expand a domain to preview its entries.
 
 - [![Web Application Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-01-32.svg?v=20261231)](#web-application-security)
 - [![Cryptography](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-02-8.svg?v=20261231)](#cryptography)
@@ -27,7 +27,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 - [![Exploit Development and Reverse Engineering](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-07-8.svg?v=20261231)](#exploit-development-and-reverse-engineering)
 - [![Hardware and Firmware Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-08-9.svg?v=20261231)](#hardware-and-firmware-security)
 - [![Capture the Flag and Wargames](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-09-26.svg?v=20261231)](#capture-the-flag-and-wargames)
-- [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-14.svg?v=20261231)](#blue-team-incident-response-and-digital-forensics)
+- [![Blue Team, Incident Response and Digital Forensics](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-10-15.svg?v=20261231)](#blue-team-incident-response-and-digital-forensics)
 - [![AI, LLM and Agent Security](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/domain-11-10.svg?v=20261231)](#ai-llm-and-agent-security)
 - [![Contributors](https://www.shenouda.nl/awesome-cyber-skills/lab-finder/img/meta-contributors.svg?v=20261231)](#contributors)
 
@@ -209,9 +209,10 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 </details>
 
 <details>
-<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 14 labs</summary>
+<summary>🛡️ <b>10. Blue Team, Incident Response and Digital Forensics</b> — 15 labs</summary>
 <ul>
 <li><a href="https://blueteamlabs.online/">Blue Team Labs Online</a></li>
+<li><a href="https://github.com/frangelbarrera/Cyber-Defense-Skills">Cyber-Defense-Skills</a></li>
 <li><a href="https://cyberdefenders.org/">CyberDefenders</a></li>
 <li><a href="https://cyberjobs.cc/cybersecurity-skills-test">CyberJobs.cc Skills Tests</a></li>
 <li><a href="https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01">CyberWebEyeOS SYN Incident Response Exercise</a></li>
@@ -399,7 +400,7 @@ Project page: [www.shenouda.nl/awesome-cyber-skills](https://www.shenouda.nl/awe
 ## Blue Team, Incident Response and Digital Forensics
 
 - [Blue Team Labs Online](https://blueteamlabs.online/) - Gamified platform for cyber defenders covering incident response, digital forensics, security operations and reverse engineering.
-- [Cyber-Defense-Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills) - Blue-team MCP environment where your AI client practices defensive exercises: CVE triage enriched with CISA KEV and FIRST EPSS, hash-only file analysis and offline investigation of Nmap, Suricata and Zeek evidence against digital-twin labs, with no exploit or write executor.
+- [Cyber-Defense-Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills) - Isolated Modbus Docker lab and offline digital-twin exercises for practicing blue-team evidence analysis, with an in-network client and exported JSONL ground truth.
 - [CyberDefenders](https://cyberdefenders.org/) - Cyber range investigations and learning paths for practicing SOC analysis.
 - [CyberJobs.cc Skills Tests](https://cyberjobs.cc/cybersecurity-skills-test) - Free browser-based cases on generated sign-in logs, process trees, web server logs, cloud policies and server code, new for every round and marked at once with the reasoning behind each answer.
 - [CyberWebEyeOS SYN Incident Response Exercise](https://cyberwebeyeos.com/?lang=en#/ddos-masasi/vaka-01) - Free browser simulation for reviewing TCP evidence, choosing a defence, comparing service health and exporting an incident report without an account.
